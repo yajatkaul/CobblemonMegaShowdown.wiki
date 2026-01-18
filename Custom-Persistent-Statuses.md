@@ -20,6 +20,7 @@ you can make these like
 - `removeMsg`: This is the lang equivalent of the message that will be sent when the status is removed
 - `minDur`: This is the minimum duration the effect lasts
 - `maxDur`: This is the maximum duration the effect lasts
+
 (180, 300) is the normal duration used by Cobblemon statuses like freeze, burn 
 
 ## After battle damage causing
@@ -48,5 +49,10 @@ you can make these like
 - `removeMsg`: This is the lang equivalent of the message that will be sent when the status is removed
 - `minDur`: This is the minimum duration the effect lasts
 - `maxDur`: This is the maximum duration the effect lasts
+
 (180, 300) is the normal duration used by Cobblemon statuses like freeze, burn 
-- `damageStatusData`
+
+damageStatusData
+- `chance`: 1 in x chance to damage
+- `damagePercent`: % of their HP damage delt with a minimum of 1
+- `healingAbility`: showdownId of the ability which can be the counter meaning if the pokemon has this ability instead of taking damage the pokemon will heal
