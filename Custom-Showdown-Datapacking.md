@@ -53,7 +53,7 @@ This wiki wont exactly teach you how to make abilities and showdown logic, you c
 This wiki wont exactly teach you how to make conditions and showdown logic, you can refer other existing abilities to craft your custom one from [Showdown](https://gitlab.com/cable-mc/cobblemon-showdown/-/blob/master/data/conditions.ts?ref_type=heads#L122) This wiki wont exactly teach you how to make conditions and showdown logic, you can refer other existing abilities to craft your custom one from [Showdown](https://gitlab.com/cable-mc/cobblemon-showdown/-/blob/master/data/conditions.ts?ref_type=heads#L122) 
 If you want to make persistent conditions which stay after battle like freeze you can refer [Custom Persistent Statuses](https://github.com/yajatkaul/CobblemonMegaShowdown/wiki/Custom-Persistent-Statuses)  
 
-## HeldItems
+## Held Items
 `data/namespace/mega_showdown/showdown/held_items/held_item_name.js`
 ```js
 {
