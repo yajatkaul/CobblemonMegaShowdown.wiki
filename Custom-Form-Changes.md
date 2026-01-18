@@ -1,4 +1,5 @@
 ## Form Change Toggle Interact
+`data/namespace/mega_showdown/form_change_toggle_interact/costume_box_incineroar.json`
 ```json
 {
     "form_apply_order": [
@@ -237,6 +238,7 @@
 ```
 
 ## Form Change Interact
+`data/namespace/mega_showdown/form_change_interact/binding_armor.json`
 ```json
 {
   "aspect_conditions": {
@@ -257,6 +259,7 @@
 
 ```
 ## Held Item Form Change
+`data/namespace/mega_showdown/held_form_change/timegear.json`
 ```json
 {
   "aspect_conditions": {
