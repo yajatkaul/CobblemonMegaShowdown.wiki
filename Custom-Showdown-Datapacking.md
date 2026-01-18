@@ -115,11 +115,51 @@ This wiki wont exactly teach you how to make held items and showdown logic, you 
 This wiki wont exactly teach you how to make moves and showdown logic, you can refer other existing abilities to craft your custom one from [Showdown](https://gitlab.com/cable-mc/cobblemon-showdown/-/blob/master/data/moves.ts?ref_type=heads#L122) 
 
 ## Scripts
-`data/namespace/mega_showdown/showdown/scripts/something.js`
+`data/namespace/mega_showdown/showdown/scripts/actions.js`
 ```js
+{
+  canMegaEvo(pokemon) {
+    const species = pokemon.species;
+    const item = pokemon.getItem();
 
+    if (species.baseSpecies === "Rayquaza") {
+      if (pokemon.terastallized || item.zMove) return null;
+      if (pokemon.baseMoves.includes("dragonascent")) return "Rayquaza-Mega";
+    }
+
+    const megaKey = species.otherFormes?.find((form) => /.*-Mega(-[a-zA-Z])?/.test(form));
+    const megaForme = megaKey && this.dex.species.get(megaKey);
+    if (
+      (this.battle.gen <= 7 || this.battle.ruleTable.has("+pokemontag:past")) &&
+      megaForme?.requiredMove &&
+      pokemon.baseMoves.includes(this.dex.toID(megaForme.requiredMove)) &&
+      !item.zMove
+    ) {
+      return megaForme.name;
+    }
+
+    if (species.name.startsWith("Tauros")) {
+      if (
+        item.megaEvolves?.some(evo => evo.startsWith("Tauros")) &&
+        item.megaStone !== species.name
+      ) {
+        return item.megaStone;
+      }
+      return null;
+    }
+
+    if (
+      item.megaEvolves?.includes(species.name) &&
+      item.megaStone !== species.name
+    ) {
+      return item.megaStone;
+    }
+
+    return null;
+  }
+}
 ```
-IDK SHIT BOUT THIS AND SHOWDOWN HAS NOTHING IN HERE
+The file note denotes the thing its changing so here `actions.js` meaning battle-actions and here its changing how the canMegaEvo function should behave. Sadly I can't find much examples for this so yea tinker with it ig.
 
 ## TypeCharts 
 `data/namespace/mega_showdown/showdown/typecharts/type_id.js`
