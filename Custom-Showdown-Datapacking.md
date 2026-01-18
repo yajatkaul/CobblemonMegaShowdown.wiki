@@ -27,6 +27,8 @@ To add custom Pokémon abilities in the game
     num: 76
 }
 ```
+`Highlights` - File name should not have any caps or spaces and the name field in the js should have em
+
 This wiki wont exactly teach you how to make abilities and showdown logic, you can refer other existing abilities to craft your custom one from [Showdown](https://gitlab.com/cable-mc/cobblemon-showdown/-/blob/master/data/abilities.ts?ref_type=heads#L90) 
 
 ## Conditions
@@ -48,6 +50,8 @@ This wiki wont exactly teach you how to make abilities and showdown logic, you c
 	},
 }
 ```
+`Highlights` - File name should not have any caps or spaces and the name field in the js should have em
+
 This wiki wont exactly teach you how to make conditions and showdown logic, you can refer other existing abilities to craft your custom one from [Showdown](https://gitlab.com/cable-mc/cobblemon-showdown/-/blob/master/data/conditions.ts?ref_type=heads#L122) This wiki wont exactly teach you how to make conditions and showdown logic, you can refer other existing abilities to craft your custom one from [Showdown](https://gitlab.com/cable-mc/cobblemon-showdown/-/blob/master/data/conditions.ts?ref_type=heads#L122) 
 If you want to make persistent conditions which stay after battle like freeze you can refer [Custom Persistent Statuses](https://github.com/yajatkaul/CobblemonMegaShowdown/wiki/Custom-Persistent-Statuses)  
 
@@ -75,6 +79,8 @@ If you want to make persistent conditions which stay after battle like freeze yo
 	gen: 7,
 }
 ```
+`Highlights` - File name should not have any caps or spaces and the name field in the js should have em
+
 This wiki wont exactly teach you how to make held items and showdown logic, you can refer other existing abilities to craft your custom one from [Showdown](https://gitlab.com/cable-mc/cobblemon-showdown/-/blob/master/data/items.ts?ref_type=heads#L103) 
 
 ## Moves
@@ -102,6 +108,11 @@ This wiki wont exactly teach you how to make held items and showdown logic, you 
 	contestType: "Cool",
 }
 ```
+`Highlights` - 
+- File `name` should not have any caps or spaces and the `name` field in the js should have em
+- `Type` field should follow the naming scheme so Flying != flying
+` `Target` field tells if the move is spread, any or all 
+
 This wiki wont exactly teach you how to make moves and showdown logic, you can refer other existing abilities to craft your custom one from [Showdown](https://gitlab.com/cable-mc/cobblemon-showdown/-/blob/master/data/moves.ts?ref_type=heads#L122) 
 
 ## Scripts
