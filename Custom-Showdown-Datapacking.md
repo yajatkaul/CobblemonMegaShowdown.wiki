@@ -105,6 +105,11 @@ This wiki wont exactly teach you how to make held items and showdown logic, you 
 This wiki wont exactly teach you how to make moves and showdown logic, you can refer other existing abilities to craft your custom one from [Showdown](https://gitlab.com/cable-mc/cobblemon-showdown/-/blob/master/data/moves.ts?ref_type=heads#L122) 
 
 ## Scripts
+`data/namespace/mega_showdown/showdown/scripts/something.js`
+```js
+
+```
+IDK SHIT BOUT THIS AND SHOWDOWN HAS NOTHING IN HERE
 
 ## TypeCharts 
 `data/namespace/mega_showdown/showdown/typecharts/type_id.js`
