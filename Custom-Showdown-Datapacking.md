@@ -1,5 +1,6 @@
 ## Abilities
 To add custom Pokémon abilities in the game
+
 `data/namespace/mega_showdown/showdown/abilities/ability_name.js`
 ```js
 {
