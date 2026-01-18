@@ -55,4 +55,4 @@ you can make these like
 damageStatusData
 - `chance`: 1 in x chance to damage
 - `damagePercent`: % of their HP damage delt with a minimum of 1
-- `healingAbility`: showdownId of the ability which can be the counter meaning if the pokemon has this ability instead of taking damage the pokemon will heal
+- `healingAbility`: showdown id of the ability which can be the counter meaning if the Pokémon has this ability instead of taking damage the Pokémon will heal
