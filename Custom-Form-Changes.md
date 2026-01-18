@@ -130,9 +130,19 @@
 }
 ```
 ## Battle Form Change
+`data/namespace/mega_showdown/battle_form/arceus_bug.json`
 ```json
-
+{
+  "pokemons": ["Arceus"],
+  "showdown_form_change_id": "bug",
+  "aspects": {
+    "apply_aspects": ["multitype=bug"],
+    "revert_aspects": ["multitype=normal"]
+  },
+  "effect": "mega_showdown:arceus_bug"
+}
 ```
+
 ## Held Item Form Change
 `data/namespace/mega_showdown/held_form_change/timegear.json`
 ```json
