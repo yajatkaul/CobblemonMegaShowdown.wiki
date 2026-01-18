@@ -276,14 +276,31 @@
 }
 ```
 # Fusion
-```json
-
-```
+There are two different types of fusions
 ## Solo Fusion
+This is similar to N-Lunarizer where one item corresponds to one form only, so Necrozma fuses Lunala with to become Dusk Wing Necrozma
+`data/namespace/mega_showdown/solo_fusion/dream_catcher.json`
 ```json
-
+{
+  "fusions": ["illusion"],
+  "pokemons": ["Mismagius"],
+  "main_pokemons": ["Rayquaza"],
+  "effect": "mega_showdown:illusion",
+  "aspect_conditions": {
+    "required_aspects_apply": [],
+    "blacklist_aspects_apply": [
+      ["mega"]
+    ],
+    "required_aspects_revert": [],
+    "blacklist_aspects_revert": [],
+    "apply_aspects": ["illusion=true"],
+    "revert_aspects": ["illusion=false"]
+  }
+}
 ```
 ## Du Fusion
+This is similar to DNA-Splicer where one item corresponds to two different forms, so Kyurem fuses with Reshiram to become White Kyurem and with Zekrom to become Black Kyurem
+`data/namespace/mega_showdown/du_fusion/dream_catcher.json`
 ```json
 
 ```
