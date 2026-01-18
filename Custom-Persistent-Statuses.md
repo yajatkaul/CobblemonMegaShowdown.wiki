@@ -1,3 +1,5 @@
+# Important 
+For the conditions to work you need to make your condition on showdown side as well and vice versa you can refer [Showdown Conditions.](https://github.com/yajatkaul/CobblemonMegaShowdown/wiki/Custom-Showdown-Datapacking#conditions)
 To create a custom status you have two different types
 ## After battle static
 Like statuses such as freeze which remain after the battles but do not cause any damage
