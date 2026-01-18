@@ -107,7 +107,7 @@ This wiki wont exactly teach you how to make held items and showdown logic, you 
 	contestType: "Cool",
 }
 ```
-`Highlights` - 
+Highlights - 
 - `Name`: The typing matters so Move Name != move name
 - `Type` field should follow the naming scheme so Flying != flying
 - `Target` field tells if the move is spread, any or all 
