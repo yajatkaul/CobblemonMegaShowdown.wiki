@@ -3,8 +3,6 @@
 - The file names should not have any Caps or Spaces in them
 
 ## Abilities
-To add custom Pokémon abilities in the game
-
 `data/namespace/mega_showdown/showdown/abilities/ability_name.js`
 ```js
 {
