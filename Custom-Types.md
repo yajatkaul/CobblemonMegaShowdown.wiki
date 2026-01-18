@@ -11,7 +11,7 @@ To create a custom type you first start of with declaring it
    "maxTypeMove": "Max ToxStrike" 
 }
 ```
-## Constraints
+## Fields
 - `name`: Name of your type
 - `id`: Showdown id of your type
 - `hue`: Color of your type so 15863808 is F21000 which is red color, you can use [Hex to Decimal](https://www.binaryhexconverter.com/hex-to-decimal-converter) for it
