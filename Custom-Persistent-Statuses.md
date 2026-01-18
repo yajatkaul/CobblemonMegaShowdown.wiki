@@ -13,7 +13,7 @@ you can make these like
    "maxDur": 300
 }
 ```
-### Constraints
+### Fields
 - `name`: This is ofc the name of your status
 - `id`: Showdown id of your status
 - `applyMsg`: This is the lang equivalent of the message that will be sent when the status is applied
@@ -42,7 +42,7 @@ you can make these like
    }
 }
 ```
-### Constraints
+### Fields
 - `name`: This is ofc the name of your status
 - `id`: Showdown id of your status
 - `applyMsg`: This is the lang equivalent of the message that will be sent when the status is applied
