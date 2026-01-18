@@ -9,11 +9,6 @@
       "dancer-costume",
       "1pride-costume",
       "trans_pride-costume",
-      "ace_pride-costume",
-      "bi_pride-costume",
-      "pan_pride-costume",
-      "tekken-costume",
-      "team_skull-costume",
       "no-costume"
     ],
     "aspect_conditions": [ 
@@ -25,11 +20,6 @@
                 ["royal_mask-costume"],
                 ["dancer-costume"],
                 ["1pride-costume"],
-                ["trans_pride-costume"],
-                ["ace_pride-costume"],
-                ["bi_pride-costume"],
-                ["pan_pride-costume"],
-                ["tekken-costume"],
                 ["team_skull-costume"]
             ],
             "apply_aspects": ["incineroar_costume=summer"]
@@ -40,12 +30,7 @@
                 ["champion-costume"],
                 ["royal_mask-costume"],
                 ["dancer-costume"],
-                ["1pride-costume"],
-                ["trans_pride-costume"],
-                ["ace_pride-costume"],
-                ["bi_pride-costume"],
-                ["pan_pride-costume"],
-                ["tekken-costume"],
+                ["1pride-costume"],,
                 ["team_skull-costume"]
             ],
             "apply_aspects": ["incineroar_costume=champion"]
@@ -57,11 +42,6 @@
                 ["royal_mask-costume"],
                 ["dancer-costume"],
                 ["1pride-costume"],
-                ["trans_pride-costume"],
-                ["ace_pride-costume"],
-                ["bi_pride-costume"],
-                ["pan_pride-costume"],
-                ["tekken-costume"],
                 ["team_skull-costume"]
             ],
             "apply_aspects": ["incineroar_costume=royal_mask"]
@@ -73,11 +53,6 @@
                 ["champion-costume"],
                 ["dancer-costume"],
                 ["1pride-costume"],
-                ["trans_pride-costume"],
-                ["ace_pride-costume"],
-                ["bi_pride-costume"],
-                ["pan_pride-costume"],
-                ["tekken-costume"],
                 ["team_skull-costume"]
             ],
             "apply_aspects": ["incineroar_costume=dancer"]
@@ -89,11 +64,6 @@
                 ["champion-costume"],
                 ["royal_mask-costume"],
                 ["1pride-costume"],
-                ["trans_pride-costume"],
-                ["ace_pride-costume"],
-                ["bi_pride-costume"],
-                ["pan_pride-costume"],
-                ["tekken-costume"],
                 ["team_skull-costume"]
             ],
             "apply_aspects": ["incineroar_costume=1pride"]
@@ -104,11 +74,6 @@
                 ["summer-costume"],
                 ["champion-costume"],
                 ["royal_mask-costume"],
-                ["trans_pride-costume"],
-                ["ace_pride-costume"],
-                ["bi_pride-costume"],
-                ["pan_pride-costume"],
-                ["tekken-costume"],
                 ["team_skull-costume"]
             ],
             "apply_aspects": ["incineroar_costume=trans_pride"]
@@ -119,11 +84,6 @@
                 ["summer-costume"],
                 ["champion-costume"],
                 ["royal_mask-costume"],
-                ["1pride-costume"],
-                ["ace_pride-costume"],
-                ["bi_pride-costume"],
-                ["pan_pride-costume"],
-                ["tekken-costume"],
                 ["team_skull-costume"]
             ],
             "apply_aspects": ["incineroar_costume=ace_pride"]
@@ -134,11 +94,6 @@
                 ["summer-costume"],
                 ["champion-costume"],
                 ["royal_mask-costume"],
-                ["1pride-costume"],
-                ["trans_pride-costume"],
-                ["bi_pride-costume"],
-                ["pan_pride-costume"],
-                ["tekken-costume"],
                 ["team_skull-costume"]
             ],
             "apply_aspects": ["incineroar_costume=bi_pride"]
@@ -149,11 +104,6 @@
                 ["summer-costume"],
                 ["champion-costume"],
                 ["royal_mask-costume"],
-                ["1pride-costume"],
-                ["trans_pride-costume"],
-                ["ace_pride-costume"],
-                ["pan_pride-costume"],
-                ["tekken-costume"],
                 ["team_skull-costume"]
             ],
             "apply_aspects": ["incineroar_costume=pan_pride"]
@@ -164,11 +114,6 @@
                 ["summer-costume"],
                 ["champion-costume"],
                 ["royal_mask-costume"],
-                ["1pride-costume"],
-                ["trans_pride-costume"],
-                ["ace_pride-costume"],
-                ["bi_pride-costume"],
-                ["tekken-costume"],
                 ["team_skull-costume"]
             ],
             "apply_aspects": ["incineroar_costume=tekken"]
@@ -179,11 +124,6 @@
                 ["summer-costume"],
                 ["champion-costume"],
                 ["royal_mask-costume"],
-                ["1pride-costume"],
-                ["trans_pride-costume"],
-                ["ace_pride-costume"],
-                ["bi_pride-costume"],
-                ["pan_pride-costume"],
                 ["team_skull-costume"]
             ],
             "apply_aspects": ["incineroar_costume=team_skull"]
@@ -194,11 +134,6 @@
                 ["summer-costume"],
                 ["champion-costume"],
                 ["royal_mask-costume"],
-                ["1pride-costume"],
-                ["trans_pride-costume"],
-                ["ace_pride-costume"],
-                ["bi_pride-costume"],
-                ["pan_pride-costume"],
                 ["tekken-costume"]
             ],
             "apply_aspects": ["incineroar_costume=no"]
@@ -211,20 +146,10 @@
         ["incineroar_costume=dancer"],
         ["incineroar_costume=1pride"],
         ["incineroar_costume=trans_pride"],
-        ["incineroar_costume=ace_pride"],
-        ["incineroar_costume=bi_pride"],
-        ["incineroar_costume=pan_pride"],
-        ["incineroar_costume=tekken"],
-        ["incineroar_costume=team_skull"],
         ["incineroar_costume=no"]
     ],
     "pokemons": ["Incineroar"], 
     "effects": [
-        "mega_showdown:costume_box",
-        "mega_showdown:costume_box",
-        "mega_showdown:costume_box",
-        "mega_showdown:costume_box",
-        "mega_showdown:costume_box",
         "mega_showdown:costume_box",
         "mega_showdown:costume_box",
         "mega_showdown:costume_box",
