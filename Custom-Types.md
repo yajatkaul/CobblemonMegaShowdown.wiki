@@ -1,4 +1,5 @@
 To create a custom type you first start of with declaring it 
+
 `data/namespace/mega_showdown/custom_type/shadow.json`
 ```json
 {
