@@ -24,4 +24,12 @@ To make your custom mega Pokémon you start of with registering your custom mega
 
 # Tera
 
-
+# Dynamax
+`data/namespace/mega_showdown/gmax/squartle.json`
+```json
+  "pokemon_showdown_id": "squartle",
+  "gmax_move": "gmaxbefuddle"
+```
+## Fields
+- `pokemon_showdown_id`: Showdown Pokémon Id of the Pokémon you want the ability to Gmax
+- `gmax_move`: Showdown move id you want to use as the gmax move you can refer [Custom Showdown Moves](https://github.com/yajatkaul/CobblemonMegaShowdown/wiki/Custom-Showdown-Datapacking#moves) to checkout how to make custom moves, and refer this [Showdown Example](https://gitlab.com/cable-mc/cobblemon-showdown/-/blob/master/data/moves.ts?ref_type=heads#L6940) on how to make a gmax move.
