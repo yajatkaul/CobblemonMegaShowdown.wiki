@@ -79,56 +79,6 @@
             "apply_aspects": ["incineroar_costume=trans_pride"]
         },
         {
-            "required_aspects_apply": [["trans_pride-costume"]],
-            "blacklist_aspects_apply": [
-                ["summer-costume"],
-                ["champion-costume"],
-                ["royal_mask-costume"],
-                ["team_skull-costume"]
-            ],
-            "apply_aspects": ["incineroar_costume=ace_pride"]
-        },
-        {
-            "required_aspects_apply": [["ace_pride-costume"]],
-            "blacklist_aspects_apply": [
-                ["summer-costume"],
-                ["champion-costume"],
-                ["royal_mask-costume"],
-                ["team_skull-costume"]
-            ],
-            "apply_aspects": ["incineroar_costume=bi_pride"]
-        },
-        {
-            "required_aspects_apply": [["bi_pride-costume"]],
-            "blacklist_aspects_apply": [
-                ["summer-costume"],
-                ["champion-costume"],
-                ["royal_mask-costume"],
-                ["team_skull-costume"]
-            ],
-            "apply_aspects": ["incineroar_costume=pan_pride"]
-        },
-        {
-            "required_aspects_apply": [["pan_pride-costume"]],
-            "blacklist_aspects_apply": [
-                ["summer-costume"],
-                ["champion-costume"],
-                ["royal_mask-costume"],
-                ["team_skull-costume"]
-            ],
-            "apply_aspects": ["incineroar_costume=tekken"]
-        },
-        {
-            "required_aspects_apply": [["tekken-costume"]],
-            "blacklist_aspects_apply": [
-                ["summer-costume"],
-                ["champion-costume"],
-                ["royal_mask-costume"],
-                ["team_skull-costume"]
-            ],
-            "apply_aspects": ["incineroar_costume=team_skull"]
-        },
-        {
             "required_aspects_apply": [["team_skull-costume"]],
             "blacklist_aspects_apply": [
                 ["summer-costume"],
