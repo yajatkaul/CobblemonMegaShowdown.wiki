@@ -111,7 +111,7 @@ This wiki wont exactly teach you how to make held items and showdown logic, you 
 `Highlights` - 
 - File `name` should not have any caps or spaces and the `name` field in the js should have em
 - `Type` field should follow the naming scheme so Flying != flying
-` `Target` field tells if the move is spread, any or all 
+- `Target` field tells if the move is spread, any or all 
 
 This wiki wont exactly teach you how to make moves and showdown logic, you can refer other existing abilities to craft your custom one from [Showdown](https://gitlab.com/cable-mc/cobblemon-showdown/-/blob/master/data/moves.ts?ref_type=heads#L122) 
 
