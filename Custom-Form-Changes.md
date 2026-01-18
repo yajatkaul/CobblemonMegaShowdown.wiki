@@ -1,3 +1,21 @@
+## Form Change Interact
+`data/namespace/mega_showdown/form_change_interact/binding_armor.json`
+```json
+{
+  "aspect_conditions": {
+    "required_aspects_apply": [],
+    "blacklist_aspects_apply": [["shadows"], ["armored"]],
+    "required_aspects_revert": [["armored"]],
+    "blacklist_aspects_revert": [],
+    "apply_aspects": ["armored=true"],
+    "revert_aspects": ["armored=false"]
+  },
+  "pokemons": ["Mewtwo"],
+  "effect": "mega_showdown:darmanitan_galar_zen",
+  "consume": 0
+}
+```
+
 ## Form Change Toggle Interact
 `data/namespace/mega_showdown/form_change_toggle_interact/costume_box_incineroar.json`
 ```json
@@ -112,23 +130,6 @@
 }
 ```
 
-## Form Change Interact
-`data/namespace/mega_showdown/form_change_interact/binding_armor.json`
-```json
-{
-  "aspect_conditions": {
-    "required_aspects_apply": [],
-    "blacklist_aspects_apply": [["shadows"], ["armored"]],
-    "required_aspects_revert": [["armored"]],
-    "blacklist_aspects_revert": [],
-    "apply_aspects": ["armored=true"],
-    "revert_aspects": ["armored=false"]
-  },
-  "pokemons": ["Mewtwo"],
-  "effect": "mega_showdown:darmanitan_galar_zen",
-  "consume": 0
-}
-```
 ## Battle Form Change
 `data/namespace/mega_showdown/battle_form/arceus_bug.json`
 ```json
