@@ -153,5 +153,6 @@ IDK SHIT BOUT THIS AND SHOWDOWN HAS NOTHING IN HERE
 }
 ```
 This is basically how much damage taken, resisted is against other types
+To create a new type refer [Custom Types](https://github.com/yajatkaul/CobblemonMegaShowdown/wiki/Custom-Types)
 
 This wiki wont exactly teach you how to make moves and showdown logic, you can refer other existing abilities to craft your custom one from [Showdown](https://gitlab.com/cable-mc/cobblemon-showdown/-/blob/master/data/typechart.ts?ref_type=heads#L2) 
