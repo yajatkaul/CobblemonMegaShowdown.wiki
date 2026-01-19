@@ -58,3 +58,8 @@ damageStatusData
 - `chance`: 1 in x chance to damage
 - `damagePercent`: % of their HP damage delt with a minimum of 1
 - `healingAbility`: showdown id of the ability which can be the counter meaning if the Pokémon has this ability instead of taking damage the Pokémon will heal
+
+# Assets
+To how the texture visual indication of your texture you would add your png
+
+`assets/cobblemon/textures/gui/party/status_statusName.png`
