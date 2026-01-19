@@ -157,7 +157,7 @@ This wiki wont exactly teach you how to make moves and showdown logic, you can r
   }
 }
 ```
-The file note denotes the thing its changing so here `actions.js` meaning battle-actions and here its changing how the canMegaEvo function should behave. Sadly I can't find much examples for this so yea tinker with it ig.
+The file note denotes the thing its changing so here `actions.js` meaning battle-actions and here its changing how the `canMegaEvo` function should behave. Sadly I can't find much examples for this so yea tinker with it ig.
 
 ## TypeCharts 
 `data/namespace/mega_showdown/showdown/typecharts/type_id.js`
