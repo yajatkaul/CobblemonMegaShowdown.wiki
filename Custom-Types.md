@@ -30,3 +30,5 @@ now put them in
 `assets/mega_showdown/textures/gui/types/toxic.png` -> 32x32
 
 `assets/mega_showdown/textures/gui/types/toxic_small.png` -> 18x18
+
+<img width="690" height="378" alt="image" src="https://github.com/user-attachments/assets/c94969dd-773f-49bb-9cb3-b4e0b03606d6" />
