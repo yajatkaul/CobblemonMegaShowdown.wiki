@@ -33,7 +33,7 @@ To assign the mega feature to the Pokémon you have 2 ways
 {
  "target": "cobblemon:eevee",
  "features": ["mega_evolution"],
-"forms": [
+ "forms": [
    {
      "name": "Mega",
      "primaryType": "fire",
