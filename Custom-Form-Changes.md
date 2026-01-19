@@ -1,4 +1,5 @@
 ## Form Change Interact
+These are items which can be used to right click on the mons to change their form. Example of this would be prison bottle which can be used to 
 `data/namespace/mega_showdown/form_change_interact/binding_armor.json`
 ```json
 {
@@ -15,8 +16,14 @@
   "consume": 0
 }
 ```
+## Fields 
+- `aspect_conditions`- This is a universal thing applied to almost all the form changes and some gimmicks, refer TODO
+- `pokemons` - All the Pokémon's on which this item can be used
+- `effect` - Particle effects to be played during form change, refer TODO
+- `consume` - Tells if the item should be consumed on use and if consumed how many 
 
 ## Form Change Toggle Interact
+
 `data/namespace/mega_showdown/form_change_toggle_interact/costume_box_incineroar.json`
 ```json
 {
