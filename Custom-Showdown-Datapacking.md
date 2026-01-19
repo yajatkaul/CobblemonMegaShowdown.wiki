@@ -57,7 +57,7 @@ If you want to make persistent conditions which stay after battle like freeze yo
 `data/namespace/mega_showdown/showdown/held_items/held_item_name.js`
 ```js
 {
-	name: "Adrenaline Orb",
+	name: "Held Item Name",
 	spritenum: 660,
 	fling: {
 		basePower: 30,
@@ -77,8 +77,6 @@ If you want to make persistent conditions which stay after battle like freeze yo
 	gen: 7,
 }
 ```
-Highlights
-- `Name`: The typing matters so Item Name != item name
 
 This wiki wont exactly teach you how to make held items and showdown logic, you can refer other existing abilities to craft your custom one from [Showdown](https://gitlab.com/cable-mc/cobblemon-showdown/-/blob/master/data/items.ts?ref_type=heads#L103) 
 
