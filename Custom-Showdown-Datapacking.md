@@ -107,8 +107,8 @@ This wiki wont exactly teach you how to make held items and showdown logic, you 
 ```
 Highlights - 
 - `Name`: The typing matters so Move Name != move name
-- `Type` field should follow the naming scheme so Flying != flying
-- `Target` field tells if the move is spread, any or all 
+- `Type`: Field should follow the naming scheme so Flying != flying
+- `Target`: Field tells if the move is spread, any or all 
 
 This wiki wont exactly teach you how to make moves and showdown logic, you can refer other existing abilities to craft your custom one from [Showdown](https://gitlab.com/cable-mc/cobblemon-showdown/-/blob/master/data/moves.ts?ref_type=heads#L122) 
 
