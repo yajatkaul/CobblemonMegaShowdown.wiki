@@ -26,5 +26,7 @@ For type effectiveness you would require to set up a typechart for your type for
 To add your custom type icon you would need 2 png's 
 one should be 18x18 and the other should be 32x32
 now put them in
+
 `assets/mega_showdown/textures/gui/types/toxic.png` -> 32x32
+
 `assets/mega_showdown/textures/gui/types/toxic_small.png` -> 18x18
