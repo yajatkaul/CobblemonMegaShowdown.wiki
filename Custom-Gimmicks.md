@@ -21,6 +21,43 @@ To make your custom mega Pokémon you start of with registering your custom mega
 - `showdown_id`: This is supposed to be the exact same as the showdown item name you can refer to [Custom Held Item](https://github.com/yajatkaul/CobblemonMegaShowdown/wiki/Custom-Showdown-Datapacking#held-items) to check how to make custom showdown held items, as for how to make a mega stone in general you can refer [Showdown Mega Stone](https://gitlab.com/cable-mc/cobblemon-showdown/-/blob/master/data/items.ts?ref_type=heads#L766) 
 - `pokemons`: This will have the species name of all the Pokémons which can be evolved using this stone
 - `aspect`: This is a universal(mostly) field which tells what aspects to apply and under only which conditions they can be applied you can refer TODO
+## Assets
+For the Mega to work you would need a few things
+### 1. Mega Form declaration
+To make a mega form you can refer how [Cobblemon](https://gitlab.com/cable-mc/cobblemon/-/blob/main/common/src/main/resources/data/cobblemon/species/generation1/charizard.json#L421) makes forms, so you can either put it in species file if its your Fakemon or you could use Species Additions if it's an existing mon. You can refer to [Species Additions](https://wiki.cobblemon.com/index.php/Species_Additions) from Cobblemon wiki.
+
+### 2. Feature Assignment
+To assign the mega feature to the Pokémon you have 2 ways
+1. Put `feature_name`: "Mega Evolution" in species additions/species
+```json
+{
+ "target": "cobblemon:eevee",
+ "features": ["mega_evolution"],
+"forms": [
+   {
+     "name": "Mega",
+     "primaryType": "fire",
+     "abilities": [
+       "flamebody",
+       "h:drought"
+     ],
+     "aspects": ["mega"],
+   }
+ ]
+}
+```
+2. Put your Pokémon in [Species Feature Assignment](https://gitlab.com/cable-mc/cobblemon/-/blob/main/common/src/main/resources/data/cobblemon/species_feature_assignments/mega_evolution.json)
+So make a file in `data/namespace/species_feature_assignments/mega_evolution.json` and add it
+```json
+{
+  "pokemon": [
+    "eevee"
+  ],
+  "features": [
+    "mega_evolution"
+  ]
+}
+```
 
 # Tera
 To add a custom tera you would first require to make a custom type, you can refer [Custom Types](https://github.com/yajatkaul/CobblemonMegaShowdown/wiki/Custom-Types), after that you would need to define a color shader for your tera
