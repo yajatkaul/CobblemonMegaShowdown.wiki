@@ -23,7 +23,8 @@ To make your custom mega Pokémon you start of with registering your custom mega
 - `aspect`: This is a universal(mostly) field which tells what aspects to apply and under only which conditions they can be applied you can refer TODO
 
 # Tera
-To add a custom tera you would first require to make a custom type, you can refer [Custom Types](https://github.com/yajatkaul/CobblemonMegaShowdown/wiki/Custom-Types), after that you would need to define a color shader for your tera,
+To add a custom tera you would first require to make a custom type, you can refer [Custom Types](https://github.com/yajatkaul/CobblemonMegaShowdown/wiki/Custom-Types), after that you would need to define a color shader for your tera
+
 `assets/namespace/mega_showdown/tera_map/unique_name.json`
 ```json
 {
