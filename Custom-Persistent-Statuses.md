@@ -62,4 +62,4 @@ damageStatusData
 # Assets
 To how the texture visual indication of your texture you would add your png
 
-`assets/cobblemon/textures/gui/party/status_statusName.png`
+`assets/cobblemon/textures/gui/party/status_name.png`
