@@ -3,6 +3,8 @@ These are items which can be used to right click on the mons to change their for
 `data/namespace/mega_showdown/form_change_interact/binding_armor.json`
 ```json
 {
+  "pokemons": ["Mewtwo"],
+  "effect": "mega_showdown:darmanitan_galar_zen",
   "aspect_conditions": {
     "apply": {
       "aspect": {
@@ -17,16 +19,14 @@ These are items which can be used to right click on the mons to change their for
       "aspects": ["armored=false"]
     }
   },
-  "pokemons": ["Mewtwo"],
-  "effect": "mega_showdown:darmanitan_galar_zen",
   "consume": 0
 }
 ```
 ## Fields 
-- `aspect_conditions`- This is a universal thing applied to almost all the form changes and some gimmicks, refer TODO
-- `pokemons` - All the Pokémon's on which this item can be used
-- `effect` - Particle effects to be played during form change, refer [Custom Particle Effects](https://github.com/yajatkaul/CobblemonMegaShowdown/wiki/Miscellaneous#particle-effects)
-- `consume` - Tells if the item should be consumed on use and if consumed how many 
+- `pokemons` - All the Pokémon's on which this item can be used.
+- `effect` - Particle effects to be played during form change, refer [Custom Particle Effects](https://github.com/yajatkaul/CobblemonMegaShowdown/wiki/Miscellaneous#particle-effects).
+- `aspect_conditions`- This is a universal thing applied to almost all the form changes and some gimmicks, refer [Aspect Conditions](https://github.com/yajatkaul/CobblemonMegaShowdown/wiki/Miscellaneous#aspect-conditions). 
+- `consume` - Tells if the item should be consumed on use and if consumed how many.
 
 # Form Change Toggle Interact
 
@@ -160,7 +160,11 @@ These are items which can be used to right click on the mons to change their for
   "effect": "mega_showdown:arceus_bug"
 }
 ```
-
+## Fields
+- `pokemons`: 
+- `showdown_form_change_id`:
+- `effect` - Particle effects to be played during form change, refer [Custom Particle Effects](https://github.com/yajatkaul/CobblemonMegaShowdown/wiki/Miscellaneous#particle-effects).
+- `aspect_conditions`- This is a universal thing applied to almost all the form changes and some gimmicks, refer [Aspect Conditions](https://github.com/yajatkaul/CobblemonMegaShowdown/wiki/Miscellaneous#aspect-conditions). 
 
 # Held Item Form Change
 `data/namespace/mega_showdown/held_form_change/timegear.json`
