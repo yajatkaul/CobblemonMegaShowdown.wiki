@@ -142,6 +142,10 @@ These are items which can be used to right click on the mons to change their for
     "consume": 0
 }
 ```
+## Fields 
+- `pokemons`: All the Pokémon's on which this item can be used.
+- `effect`: Particle effects to be played during form change, refer [Custom Particle Effects](https://github.com/yajatkaul/CobblemonMegaShowdown/wiki/Miscellaneous#particle-effects).
+- `aspect_conditions`: This is a universal thing applied to almost all the form changes and some gimmicks, refer [Aspect Conditions](https://github.com/yajatkaul/CobblemonMegaShowdown/wiki/Miscellaneous#aspect-conditions). 
 
 # Battle Form Change
 `data/namespace/mega_showdown/battle_form/arceus_bug.json`
@@ -210,6 +214,7 @@ This is similar to N-Lunarizer where one item corresponds to one form only, so N
   }
 }
 ```
+## Fields 
 - `fusions`: This should contain the aspects on a Pokémon when its fused.
 - `pokemons`: This contains the list of Pokémon's which can use used in fusing.
 - `main_pokemons`: This contains the list of Pokémon's which can act as the main Pokémon to which others are fused.
