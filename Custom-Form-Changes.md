@@ -1,4 +1,4 @@
-## Form Change Interact
+# Form Change Interact
 These are items which can be used to right click on the mons to change their form. Example of this would be prison bottle which can be used to 
 `data/namespace/mega_showdown/form_change_interact/binding_armor.json`
 ```json
@@ -28,7 +28,7 @@ These are items which can be used to right click on the mons to change their for
 - `effect` - Particle effects to be played during form change, refer [Custom Particle Effects](https://github.com/yajatkaul/CobblemonMegaShowdown/wiki/Miscellaneous#particle-effects)
 - `consume` - Tells if the item should be consumed on use and if consumed how many 
 
-## Form Change Toggle Interact
+# Form Change Toggle Interact
 
 `data/namespace/mega_showdown/form_change_toggle_interact/costume_box_incineroar.json`
 ```json
@@ -143,7 +143,7 @@ These are items which can be used to right click on the mons to change their for
 }
 ```
 
-## Battle Form Change
+# Battle Form Change
 `data/namespace/mega_showdown/battle_form/arceus_bug.json`
 ```json
 {
@@ -162,7 +162,7 @@ These are items which can be used to right click on the mons to change their for
 ```
 
 
-## Held Item Form Change
+# Held Item Form Change
 `data/namespace/mega_showdown/held_form_change/timegear.json`
 ```json
 {
