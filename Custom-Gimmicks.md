@@ -16,8 +16,8 @@ To make your custom mega Pokémon you start of with registering your custom mega
 }
 ```
 ## Fields
-- `showdown_id`: This is supposed to be the exact same as the showdown item name you can refer to [Custom Held Item](https://github.com/yajatkaul/CobblemonMegaShowdown/wiki/Custom-Showdown-Datapacking#held-items) to check how to make custom showdown held items, as for how to make a mega stone in general you can refer [Showdown Mega Stone](https://gitlab.com/cable-mc/cobblemon-showdown/-/blob/master/data/items.ts?ref_type=heads#L766) 
-- `pokemons`: This will have the species name of all the Pokémons which can be evolved using this stone.
+- `showdown_id*`: This is supposed to be the exact same as the showdown item name you can refer to [Custom Held Item](https://github.com/yajatkaul/CobblemonMegaShowdown/wiki/Custom-Showdown-Datapacking#held-items) to check how to make custom showdown held items, as for how to make a mega stone in general you can refer [Showdown Mega Stone](https://gitlab.com/cable-mc/cobblemon-showdown/-/blob/master/data/items.ts?ref_type=heads#L766) 
+- `pokemons*`: This will have the species name of all the Pokémons which can be evolved using this stone.
 - `aspect_conditions`: This is a universal(mostly) field which tells what aspects to apply and under only which conditions they can be applied you can refer [Aspect Conditions](https://github.com/yajatkaul/CobblemonMegaShowdown/wiki/Miscellaneous#aspect-conditions).
 ## Assets
 For the Mega to work you would need a few things
@@ -83,8 +83,8 @@ Currently the supported colors are red, blue, green, yellow, brown, light_blue, 
 }
 ```
 ## Fields
-- `pokemon_showdown_id`: Showdown Pokémon Id of the Pokémon you want the ability to Gmax
-- `gmax_move`: Showdown move id you want to use as the gmax move you can refer [Custom Showdown Moves](https://github.com/yajatkaul/CobblemonMegaShowdown/wiki/Custom-Showdown-Datapacking#moves) to checkout how to make custom moves, and refer this [Showdown Example](https://gitlab.com/cable-mc/cobblemon-showdown/-/blob/master/data/moves.ts?ref_type=heads#L6940) on how to make a gmax move.
+- `pokemon_showdown_id*`: Showdown Pokémon Id of the Pokémon you want the ability to Gmax
+- `gmax_move*`: Showdown move id you want to use as the gmax move you can refer [Custom Showdown Moves](https://github.com/yajatkaul/CobblemonMegaShowdown/wiki/Custom-Showdown-Datapacking#moves) to checkout how to make custom moves, and refer this [Showdown Example](https://gitlab.com/cable-mc/cobblemon-showdown/-/blob/master/data/moves.ts?ref_type=heads#L6940) on how to make a gmax move.
 
 ## Z Crystal
 `data/namespace/mega_showdown/z_crystal_item/waterium_z.json`
@@ -94,5 +94,5 @@ Currently the supported colors are red, blue, green, yellow, brown, light_blue, 
   "color": "yellow"
 }
 ```
-- `showdown_item_id`: This is supposed to be the exact same as the showdown item name you can refer to [Custom Held Item](https://github.com/yajatkaul/CobblemonMegaShowdown/wiki/Custom-Showdown-Datapacking#held-items) to check how to make custom showdown held items, as for how to make a z crystal in general you can refer [Showdown Z Crystal](https://gitlab.com/cable-mc/cobblemon-showdown/-/blob/master/data/items.ts?ref_type=heads#L225).
-- `color`: This is the glow color the Pokémon receives during the z move, these are the possible colors as of now red, blue, green, yellow, brown, light_blue, purple, magenta, black, gray, lime, indigo, tan, white.
+- `showdown_item_id*`: This is supposed to be the exact same as the showdown item name you can refer to [Custom Held Item](https://github.com/yajatkaul/CobblemonMegaShowdown/wiki/Custom-Showdown-Datapacking#held-items) to check how to make custom showdown held items, as for how to make a z crystal in general you can refer [Showdown Z Crystal](https://gitlab.com/cable-mc/cobblemon-showdown/-/blob/master/data/items.ts?ref_type=heads#L225).
+- `color*`: This is the glow color the Pokémon receives during the z move, these are the possible colors as of now red, blue, green, yellow, brown, light_blue, purple, magenta, black, gray, lime, indigo, tan, white.
