@@ -48,7 +48,7 @@ This is something applied universally to a lot of things, this dictates how and 
 ```
 
 # Particle Effects
-This is file which contains all the data for the particles/animations that have to be applied when aspects are applied/reverted during certain events. The particles can be of two different types Minecraft which is used to play vanilla particle effects in a boom effect and you can normally apply sounds and Pokémon animations on apply/revert and Snowstorm which is used to play [Snowstorm Particles](https://snowstorm.net/).
+This is file which contains all the data for the particles/animations that have to be applied when aspects are applied/reverted during certain events. The particles can be of two different types [Minecraft](https://www.digminecraft.com/lists/particle_list_pe.php) which is used to play vanilla particle effects in a boom effect and you can normally apply sounds and Pokémon animations on apply/revert and Snowstorm which is used to play [Snowstorm Particles](https://snowstorm.net/).
 
 `data/namespace/mega_showdown/effect/effect_name.json`
 ```json
