@@ -1,6 +1,6 @@
 # Aspect Conditions 
 This is something applied universally to a lot of things, this dictates how and only under what conditions the form changes and what form is supposed to be changed, it contains the data for applying as well as reverting in one.
-`Note`: For logic handled on the Showdown side meaning if this is used is some feature which has to do with battles such as `Battle Form Change` then this wont be of any use rather you would have to write that logic on the Showdown side only using `Showdown Scripting`, you could refer [Custom Showdown Datapacking](https://github.com/yajatkaul/CobblemonMegaShowdown/wiki/Custom-Showdown-Datapacking)
+`Note`: For logic handled on the Showdown side meaning if this is used is some feature which has to do with battles such as `Battle Form Change` then this wont be of any use rather you would have to write that logic on the Showdown side only using `Showdown Scripting`, you could refer [Custom Showdown Datapacking](https://github.com/yajatkaul/CobblemonMegaShowdown/wiki/Custom-Showdown-Datapacking).
 ```json
 {
   //Whatever you are making
@@ -49,6 +49,7 @@ This is something applied universally to a lot of things, this dictates how and 
 
 # Particle Effects
 This is file which contains all the data for the particles/animations that have to be applied when aspects are applied/reverted during certain events. The particles can be of two different types Minecraft which is used to play vanilla particle effects in a boom effect and you can normally apply sounds and Pokémon animations on apply/revert and Snowstorm which is used to play [Snowstorm Particles](https://snowstorm.net/).
+
 `data/namespace/mega_showdown/effect/effect_name.json`
 ```json
 {
