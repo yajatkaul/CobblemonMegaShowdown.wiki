@@ -41,7 +41,8 @@ There are 2 components that you need -
   - [mega](https://github.com/yajatkaul/CobblemonMegaShowdown/wiki/Custom-Gimmicks#mega)
   - [showdown_item](https://github.com/yajatkaul/CobblemonMegaShowdown/wiki/Custom-Showdown-Item)
   - [z_crystal_item](https://github.com/yajatkaul/CobblemonMegaShowdown/wiki/Custom-Gimmicks#z-crystal)
+- `mega_showdown:registry_location_component`:This should be the Resourcelocation of your file so `namespace:filename`
 
-- `mega_showdown:registry_location_component`:This should be the Resourcelocation of your file so namespace:filename
+Rest of it follows simple [Recipe Datapacking](https://minecraft.wiki/w/Recipe), a generator can be found [here](https://misode.github.io/recipe/?share=dKkFmsSsCJ).
 
 # MSD Command 
