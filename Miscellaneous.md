@@ -107,10 +107,19 @@ This is file which contains all the data for the particles/animations that have 
 ```
 
 ##  Fields
-- `Minecraft`: Minecraft particle settings
-  - `particle_apply`: Resourcelocation of the vanilla particle you want to be played during apply.
-  - `particle_revert`: Resourcelocation of the vanilla particle you want to be played during revert. 
-- `Snowstorm`: Snowstorm particle settings
-  -
+- `minecraft`: Minecraft particle settings
+  - `particle_apply/revert`: Resourcelocation of the vanilla particle you want to be played during apply/revert.
+- `snowstorm`: Snowstorm particle settings
+  - `particle_apply/revert`: Resourcelocation of the snowstorm particle you want to be played during apply/revert.
+  - `source_apply/revert`: This is the name of the locator on the model you are playing the particles from.
+  - `apply/revert_after`: This is a x second delay you can apply to sync with your particles wrt your aspects being applied.
+- `sound_apply/revert`: Sound settings
+  - `sound_id`: Resourcelocation of your sound.
+  - `pitch`: Pitch of your sound.
+  - `vol`: Volume of your sound.
+- `animations`: Pokémon animations settings
+  - `animations_apply/revert`: This is supposed to be the animation name you want to play during this whole effect.
+  - `expressions_apply/revert`: This can hold a MoLang expression you would want to execute during this whole effect.
+  - `apply/revert_delay`: This is a x second delay after the effect has started when you want to play the animation.
 - `battle_pause_apply`: When an effect is being applied during a battle and you require a pause in the battle for your particles to be played you can add a x second delay to the battle using this.
 - `battle_pause_revert`: When an effect is being reverted during a battle and you require a pause in the battle for your particles to be played you can add a x second delay to the battle using this.
