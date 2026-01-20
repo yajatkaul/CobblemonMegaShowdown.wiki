@@ -140,3 +140,39 @@ This is file which contains all the data for the particles/animations that have 
   - `apply/revert_delay`: This is a x second delay after the effect has started when you want to play the animation.
 - `battle_pause_apply`: When an effect is being applied during a battle and you require a pause in the battle for your particles to be played you can add a x second delay to the battle using this.
 - `battle_pause_revert`: When an effect is being reverted during a battle and you require a pause in the battle for your particles to be played you can add a x second delay to the battle using this.
+
+# Size Configuration
+You can change the size and position of your Pokémon's attachments like `Tera Hats`, `Tera Crystal`, `Dynamax Clouds`
+
+`assets/mega_showdown/msd_sizer/charizard.json`
+```json
+{
+  "size_config": {
+    "msd:dmax": {
+      "scale": [1.0, 1.0, 1.0],
+      "translate": [0.0, 0.0, 0.0]
+    },
+    "msd:tera_stellar": {
+      "scale": [1.2, 1.2, 1.2],
+      "translate": [0.0, 0.5, 0.0]
+    },
+    "msd:tera_crystal": {
+      "scale": [1.2, 1.2, 1.2]
+    }
+  },
+  "forms": {
+    "Mega-X": {
+      "msd:tera_stellar": {
+        "scale": [1.4, 1.4, 1.4],
+        "translate": [0.0, 0.8, 0.0]
+      }
+    },
+    "Galar": {
+      "msd:dmax": {
+        "scale": [1.4, 1.4, 1.4],
+        "translate": [1.0, 1.8, 1.0]
+      }
+    }
+  }
+}
+```
