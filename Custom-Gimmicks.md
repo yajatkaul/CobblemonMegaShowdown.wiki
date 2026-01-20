@@ -4,16 +4,14 @@ To make your custom mega Pokémon you start of with registering your custom mega
 ```json
 {
   "showdown_id": "abomasite",
-  "pokemons": [
-    "Abomasnow"
-  ],
-  "aspect": {
-    "apply_aspects": [
-      "mega_evolution=mega"
-    ],
-    "revert_aspects": [
-      "mega_evolution=none"
-    ]
+  "pokemons": ["Abomasnow"],
+  "aspect_conditions": {
+    "apply": {
+      "aspects": ["mega_evolution=mega"]
+    },
+    "revert": {
+      "aspects": ["mega_evolution=none"]
+    }
   }
 }
 ```
