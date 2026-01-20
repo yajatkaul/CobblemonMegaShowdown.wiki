@@ -24,7 +24,7 @@ These are items which can be used to right click on the mons to change their for
 }
 ```
 ## Fields 
-- `pokemons`: All the Pokémon's on which this item can be used.
+- `pokemons*`: All the Pokémon's on which this item can be used.
 - `effect`: Particle effects to be played during form change, refer [Custom Particle Effects](https://github.com/yajatkaul/CobblemonMegaShowdown/wiki/Miscellaneous#particle-effects).
 - `aspect_conditions`: This is a universal thing applied to almost all the form changes and some gimmicks, refer [Aspect Conditions](https://github.com/yajatkaul/CobblemonMegaShowdown/wiki/Miscellaneous#aspect-conditions). 
 - `consume`: Tells if the item should be consumed on use and if consumed how many.
@@ -83,8 +83,8 @@ These are items which can be used to right click on the mons to toggle their for
 }
 ```
 ## Fields 
-- `pokemons`: All the Pokémon's on which this item can be used.
-- `form_apply_order`: This should contain the linear order in which the forms should toggle.
+- `pokemons*`: All the Pokémon's on which this item can be used.
+- `form_apply_order*`: This should contain the linear order in which the forms should toggle.
 - `effect`: Particle effects to be played during form change, refer [Custom Particle Effects](https://github.com/yajatkaul/CobblemonMegaShowdown/wiki/Miscellaneous#particle-effects).
 - `aspect_conditions`: This is a universal thing applied to almost all the form changes and some gimmicks, refer [Aspect Conditions](https://github.com/yajatkaul/CobblemonMegaShowdown/wiki/Miscellaneous#aspect-conditions), Do note that this is a list case not a single case so its multiple Aspect Conditions in there, these conditions also follow the order you define in `form_apply_order`. 
 - `consume`: Tells if the item should be consumed on use and if consumed how many.
@@ -107,8 +107,8 @@ These are items which can be used to right click on the mons to toggle their for
 }
 ```
 ## Fields
-- `pokemons`: Pokemon's on which this form change should be applicable for.
-- `showdown_form_change_id`: ID of the form change in showdown side.
+- `pokemons*`: Pokemon's on which this form change should be applicable for.
+- `showdown_form_change_id*`: ID of the form change in showdown side.
 - `effect`: Particle effects to be played during form change, refer [Custom Particle Effects](https://github.com/yajatkaul/CobblemonMegaShowdown/wiki/Miscellaneous#particle-effects).
 - `aspect_conditions`: This is a universal thing applied to almost all the form changes and some gimmicks, refer [Aspect Conditions](https://github.com/yajatkaul/CobblemonMegaShowdown/wiki/Miscellaneous#aspect-conditions). 
 
@@ -135,6 +135,12 @@ These are items which can be used to right click on the mons to toggle their for
   "tradable": false
 }
 ```
+### Fields
+- `pokemon*`: List of Pokémon's that can use this item to change form.
+- `tradable`: Tells if the Pokémon should be tradable while holding that item.
+- `effect`: Particle effects to be played during form change, refer [Custom Particle Effects](https://github.com/yajatkaul/CobblemonMegaShowdown/wiki/Miscellaneous#particle-effects).
+- `aspect_conditions`: This is a universal thing applied to almost all the form changes and some gimmicks, refer [Aspect Conditions](https://github.com/yajatkaul/CobblemonMegaShowdown/wiki/Miscellaneous#aspect-conditions). 
+
 # Fusion
 There are two different types of fusions
 ## Solo Fusion
@@ -163,9 +169,9 @@ This is similar to N-Lunarizer where one item corresponds to one form only, so N
 }
 ```
 ### Fields 
-- `fusions`: This should contain the aspects on a Pokémon when its fused.
-- `pokemons`: This contains the list of Pokémon's which can use used in fusing.
-- `main_pokemons`: This contains the list of Pokémon's which can act as the main Pokémon to which others are fused.
+- `fusions*`: This should contain the aspects on a Pokémon when its fused.
+- `pokemons*`: This contains the list of Pokémon's which can use used in fusing.
+- `main_pokemons*`: This contains the list of Pokémon's which can act as the main Pokémon to which others are fused.
 - `effect`: Particle effects to be played during form change, refer [Custom Particle Effects](https://github.com/yajatkaul/CobblemonMegaShowdown/wiki/Miscellaneous#particle-effects).
 - `aspect_conditions`: This is a universal thing applied to almost all the form changes and some gimmicks, refer [Aspect Conditions](https://github.com/yajatkaul/CobblemonMegaShowdown/wiki/Miscellaneous#aspect-conditions). 
 
@@ -226,11 +232,11 @@ This is similar to DNA-Splicer where one item corresponds to two different forms
 }
 ```
 ### Fields
-- `fusions1`: Aspects that will be present on the main Pokémon when fused with the first fusion partner (e.g., "white" for White Kyurem).
-- `fusions2`: Aspects that will be present on the main Pokémon when fused with the second fusion partner (e.g., "black" for Black Kyurem).
-- `pokemons1`: List of Pokémon that can act as the first fusion partner (e.g., Reshiram).
-- `pokemons2`: List of Pokémon that can act as the second fusion partner (e.g., Zekrom).
-- `main_pokemons`: List of Pokémon that act as the main/base Pokémon in the fusion (e.g., Kyurem).
+- `fusions1*`: Aspects that will be present on the main Pokémon when fused with the first fusion partner (e.g., "white" for White Kyurem).
+- `fusions2*`: Aspects that will be present on the main Pokémon when fused with the second fusion partner (e.g., "black" for Black Kyurem).
+- `pokemons1*`: List of Pokémon that can act as the first fusion partner (e.g., Reshiram).
+- `pokemons2*`: List of Pokémon that can act as the second fusion partner (e.g., Zekrom).
+- `main_pokemons*`: List of Pokémon that act as the main/base Pokémon in the fusion (e.g., Kyurem).
 - `effects`: Particle effects to be played during form change, refer [Custom Particle Effects](https://github.com/yajatkaul/CobblemonMegaShowdown/wiki/Miscellaneous#particle-effects).
   - `effect_for_fusion1`: When fusion one takes place which particles should be used.
   - `effect_for_fusion2`: When fusion two takes place which particles should be used.
