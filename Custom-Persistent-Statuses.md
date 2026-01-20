@@ -63,3 +63,5 @@ damageStatusData
 To how the texture visual indication of your texture you would add your png
 
 `assets/cobblemon/textures/gui/party/status_statusname.png`
+
+<img width="570" height="150" alt="image" src="https://github.com/user-attachments/assets/1d1c4c8f-199c-4654-a647-02ff49978717" />
