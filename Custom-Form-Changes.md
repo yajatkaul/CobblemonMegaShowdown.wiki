@@ -1,5 +1,6 @@
 # Form Change Interact
-These are items which can be used to right click on the mons to change their form. Example of this would be prison bottle which can be used to 
+These are items which can be used to right click on the mons to change their form. Example of this would be Prison Bottle which can be used to change Hoopa to it's unbound form.
+
 `data/namespace/mega_showdown/form_change_interact/binding_armor.json`
 ```json
 {
@@ -29,6 +30,7 @@ These are items which can be used to right click on the mons to change their for
 - `consume`: Tells if the item should be consumed on use and if consumed how many.
 
 # Form Change Toggle Interact
+These are items which can be used to right click on the mons to toggle their forms. Example of this would be Deoxys Meteoroid which can be used to change Deoxys between its 4 forms.
 
 `data/namespace/mega_showdown/form_change_toggle_interact/costume_box_incineroar.json`
 ```json
