@@ -79,7 +79,6 @@ These are items which can be used to right click on the mons to toggle their for
 ## Fields 
 - `pokemons`: All the Pokémon's on which this item can be used.
 - `form_apply_order`: This should contain the linear order in which the forms should toggle.
-- `form_aspect_apply_order`: This should contain the linear order in which the aspects should change, should follow `form_apply_order`.
 - `effect`: Particle effects to be played during form change, refer [Custom Particle Effects](https://github.com/yajatkaul/CobblemonMegaShowdown/wiki/Miscellaneous#particle-effects).
 - `aspect_conditions`: This is a universal thing applied to almost all the form changes and some gimmicks, refer [Aspect Conditions](https://github.com/yajatkaul/CobblemonMegaShowdown/wiki/Miscellaneous#aspect-conditions), Do note that this is a list case not a single case so its multiple Aspect Conditions in there, these conditions also follow the order you define in `form_apply_order`. 
 - `consume`: Tells if the item should be consumed on use and if consumed how many.
