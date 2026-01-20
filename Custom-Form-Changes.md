@@ -32,7 +32,7 @@ These are items which can be used to right click on the mons to change their for
 # Form Change Toggle Interact
 These are items which can be used to right click on the mons to toggle their forms. Example of this would be Deoxys Meteoroid which can be used to change Deoxys between its 4 forms.
 
-`data/namespace/mega_showdown/form_change_toggle_interact/costume_box_incineroar.json`
+`data/namespace/mega_showdown/form_change_toggle_interact/deoxys_meteoroid.json`
 ```json
 {
     "form_apply_order": [
