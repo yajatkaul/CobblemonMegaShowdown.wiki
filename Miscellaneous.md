@@ -9,7 +9,7 @@ This is something applied universally to a lot of things, this dictates how and 
      "apply": {
         "aspect": {
           "required_aspects": [["galar", "shiny"], ["mega"]],
-          "blacklist_aspects": [["mega_x]]
+          "blacklist_aspects": [["mega_x"]]
         },
         "form": {
           "required_forms": ["Galar"],
@@ -23,7 +23,7 @@ This is something applied universally to a lot of things, this dictates how and 
           "required_moves": [["razorleaf", "ember"], ["water_gun"]],
           "blacklist_moves": [["raindance"]]
         },
-        "aspects": []
+        "aspects": ["galar=true"]
      },
      "revert": {
         "aspect": {
@@ -42,7 +42,7 @@ This is something applied universally to a lot of things, this dictates how and 
           "required_moves": [],
           "blacklist_moves": []
         },
-        "aspects": []
+        "aspects": ["galar=false"]
      }
    }
 }
