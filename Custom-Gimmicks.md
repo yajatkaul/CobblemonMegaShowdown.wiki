@@ -28,7 +28,7 @@ To make a mega form you can refer how [Cobblemon](https://gitlab.com/cable-mc/co
 
 ### 2. Feature Assignment
 To assign the mega feature to the Pokémon you have 2 ways
-1. Put `feature_name`: "Mega Evolution" in species additions/species
+Put `feature_name`: "Mega Evolution" in species additions/species
 ```json
 {
  "target": "cobblemon:eevee",
@@ -46,7 +46,9 @@ To assign the mega feature to the Pokémon you have 2 ways
  ]
 }
 ```
-2. Put your Pokémon in [Species Feature Assignment](https://gitlab.com/cable-mc/cobblemon/-/blob/main/common/src/main/resources/data/cobblemon/species_feature_assignments/mega_evolution.json)
+Or
+
+Put your Pokémon in [Species Feature Assignment](https://gitlab.com/cable-mc/cobblemon/-/blob/main/common/src/main/resources/data/cobblemon/species_feature_assignments/mega_evolution.json)
 So make a file in `data/namespace/species_feature_assignments/mega_evolution.json` and add it
 ```json
 {
