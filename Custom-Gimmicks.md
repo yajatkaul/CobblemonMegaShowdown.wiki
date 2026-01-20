@@ -77,8 +77,10 @@ Currently the supported colors are red, blue, green, yellow, brown, light_blue, 
 # Dynamax
 `data/namespace/mega_showdown/gmax/squartle.json`
 ```json
+{
   "pokemon_showdown_id": "squartle",
   "gmax_move": "gmaxbefuddle"
+}
 ```
 ## Fields
 - `pokemon_showdown_id`: Showdown Pokémon Id of the Pokémon you want the ability to Gmax
@@ -87,8 +89,10 @@ Currently the supported colors are red, blue, green, yellow, brown, light_blue, 
 ## Z Crystal
 `data/namespace/mega_showdown/z_crystal_item/waterium_z.json`
 ```json
+{
   "showdown_item_id": "aloraichiumz",
   "color": "yellow"
+}
 ```
 - `showdown_item_id`: This is supposed to be the exact same as the showdown item name you can refer to [Custom Held Item](https://github.com/yajatkaul/CobblemonMegaShowdown/wiki/Custom-Showdown-Datapacking#held-items) to check how to make custom showdown held items, as for how to make a z crystal in general you can refer [Showdown Z Crystal](https://gitlab.com/cable-mc/cobblemon-showdown/-/blob/master/data/items.ts?ref_type=heads#L225).
 - `color`: This is the glow color the Pokémon receives during the z move, these are the possible colors as of now red, blue, green, yellow, brown, light_blue, purple, magenta, black, gray, lime, indigo, tan, white.
