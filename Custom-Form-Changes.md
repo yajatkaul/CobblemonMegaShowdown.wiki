@@ -4,12 +4,18 @@ These are items which can be used to right click on the mons to change their for
 ```json
 {
   "aspect_conditions": {
-    "required_aspects_apply": [],
-    "blacklist_aspects_apply": [["shadows"], ["armored"]],
-    "required_aspects_revert": [["armored"]],
-    "blacklist_aspects_revert": [],
-    "apply_aspects": ["armored=true"],
-    "revert_aspects": ["armored=false"]
+    "apply": {
+      "aspect": {
+        "blacklist_aspects_apply": [[], []]
+      },
+      "aspects": ["armored=true"],
+    },
+    "revert": {
+      "aspect": {
+        "required_aspects_revert": [["armored"]]
+      },
+      "aspects": ["armored=false"]
+    }
   },
   "pokemons": ["Mewtwo"],
   "effect": "mega_showdown:darmanitan_galar_zen",
