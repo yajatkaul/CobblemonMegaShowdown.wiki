@@ -150,7 +150,7 @@ This is similar to N-Lunarizer where one item corresponds to one form only, so N
   }
 }
 ```
-## Fields 
+### Fields 
 - `fusions`: This should contain the aspects on a Pokémon when its fused.
 - `pokemons`: This contains the list of Pokémon's which can use used in fusing.
 - `main_pokemons`: This contains the list of Pokémon's which can act as the main Pokémon to which others are fused.
@@ -163,3 +163,6 @@ This is similar to DNA-Splicer where one item corresponds to two different forms
 ```json
 
 ```
+### Fields
+- `effect`: Particle effects to be played during form change, refer [Custom Particle Effects](https://github.com/yajatkaul/CobblemonMegaShowdown/wiki/Miscellaneous#particle-effects).
+- `aspect_conditions`: This is a universal thing applied to almost all the form changes and some gimmicks, refer [Aspect Conditions](https://github.com/yajatkaul/CobblemonMegaShowdown/wiki/Miscellaneous#aspect-conditions). 
