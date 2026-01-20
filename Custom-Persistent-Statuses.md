@@ -16,12 +16,12 @@ you can make these like
 }
 ```
 ### Fields
-- `name`: This is ofc the name of your status
-- `id`: Showdown id of your status
-- `applyMsg`: This is the lang equivalent of the message that will be sent when the status is applied
-- `removeMsg`: This is the lang equivalent of the message that will be sent when the status is removed
-- `minDur`: This is the minimum duration the effect lasts
-- `maxDur`: This is the maximum duration the effect lasts
+- `name*`: This is ofc the name of your status
+- `id*`: Showdown id of your status
+- `applyMsg*`: This is the lang equivalent of the message that will be sent when the status is applied
+- `removeMsg*`: This is the lang equivalent of the message that will be sent when the status is removed
+- `minDur*`: This is the minimum duration the effect lasts
+- `maxDur*`: This is the maximum duration the effect lasts
 
 (180, 300) is the normal duration used by Cobblemon statuses like freeze, burn 
 
@@ -45,19 +45,19 @@ you can make these like
 }
 ```
 ### Fields
-- `name`: This is ofc the name of your status
-- `id`: Showdown id of your status
-- `applyMsg`: This is the lang equivalent of the message that will be sent when the status is applied
-- `removeMsg`: This is the lang equivalent of the message that will be sent when the status is removed
-- `minDur`: This is the minimum duration the effect lasts
-- `maxDur`: This is the maximum duration the effect lasts
+- `name*`: This is ofc the name of your status
+- `id*`: Showdown id of your status
+- `applyMsg*`: This is the lang equivalent of the message that will be sent when the status is applied
+- `removeMsg*`: This is the lang equivalent of the message that will be sent when the status is removed
+- `minDur*`: This is the minimum duration the effect lasts
+- `maxDur*`: This is the maximum duration the effect lasts
 
 (180, 300) is the normal duration used by Cobblemon statuses like freeze, burn 
 
 damageStatusData
-- `chance`: 1 in x chance to damage
-- `damagePercent`: % of their HP damage delt with a minimum of 1
-- `healingAbility`: showdown id of the ability which can be the counter meaning if the Pokémon has this ability instead of taking damage the Pokémon will heal
+- `chance*`: 1 in x chance to damage
+- `damagePercent*`: % of their HP damage delt with a minimum of 1
+- `healingAbility*`: showdown id of the ability which can be the counter meaning if the Pokémon has this ability instead of taking damage the Pokémon will heal
 
 # Assets
 To how the texture visual indication of your texture you would add your png
