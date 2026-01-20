@@ -39,86 +39,35 @@ These are items which can be used to right click on the mons to toggle their for
       "summer-costume",
       "champion-costume",
       "royal_mask-costume",
-      "dancer-costume",
-      "1pride-costume",
-      "trans_pride-costume",
-      "no-costume"
+      "dancer-costume"
     ],
     "aspect_conditions": [ 
         {
             "required_aspects_apply": [],
-            "blacklist_aspects_apply": [
-                ["summer-costume"],
-                ["champion-costume"],
-                ["royal_mask-costume"],
-                ["dancer-costume"],
-                ["1pride-costume"],
-                ["team_skull-costume"]
-            ],
             "apply_aspects": ["incineroar_costume=summer"]
         },
         {
             "required_aspects_apply": [["summer-costume"]],
-            "blacklist_aspects_apply": [
-                ["champion-costume"],
-                ["royal_mask-costume"],
-                ["dancer-costume"],
-                ["1pride-costume"],,
-                ["team_skull-costume"]
-            ],
             "apply_aspects": ["incineroar_costume=champion"]
         },
         {
             "required_aspects_apply": [["champion-costume"]],
-            "blacklist_aspects_apply": [
-                ["summer-costume"],
-                ["royal_mask-costume"],
-                ["dancer-costume"],
-                ["1pride-costume"],
-                ["team_skull-costume"]
-            ],
             "apply_aspects": ["incineroar_costume=royal_mask"]
         },
         {
             "required_aspects_apply": [["royal_mask-costume"]],
-            "blacklist_aspects_apply": [
-                ["summer-costume"],
-                ["champion-costume"],
-                ["dancer-costume"],
-                ["1pride-costume"],
-                ["team_skull-costume"]
-            ],
             "apply_aspects": ["incineroar_costume=dancer"]
         },
         {
             "required_aspects_apply": [["dancer-costume"]],
-            "blacklist_aspects_apply": [
-                ["summer-costume"],
-                ["champion-costume"],
-                ["royal_mask-costume"],
-                ["1pride-costume"],
-                ["team_skull-costume"]
-            ],
             "apply_aspects": ["incineroar_costume=1pride"]
         },
         {
             "required_aspects_apply": [["1pride-costume"]],
-            "blacklist_aspects_apply": [
-                ["summer-costume"],
-                ["champion-costume"],
-                ["royal_mask-costume"],
-                ["team_skull-costume"]
-            ],
             "apply_aspects": ["incineroar_costume=trans_pride"]
         },
         {
             "required_aspects_apply": [["team_skull-costume"]],
-            "blacklist_aspects_apply": [
-                ["summer-costume"],
-                ["champion-costume"],
-                ["royal_mask-costume"],
-                ["tekken-costume"]
-            ],
             "apply_aspects": ["incineroar_costume=no"]
         }
     ],
@@ -126,28 +75,25 @@ These are items which can be used to right click on the mons to toggle their for
         ["incineroar_costume=summer"],
         ["incineroar_costume=champion"],
         ["incineroar_costume=royal_mask"],
-        ["incineroar_costume=dancer"],
-        ["incineroar_costume=1pride"],
-        ["incineroar_costume=trans_pride"],
-        ["incineroar_costume=no"]
+        ["incineroar_costume=dancer"]
     ],
     "pokemons": ["Incineroar"], 
     "effects": [
-        "mega_showdown:costume_box",
-        "mega_showdown:costume_box",
-        "mega_showdown:costume_box",
-        "mega_showdown:costume_box",
-        "mega_showdown:costume_box",
-        "mega_showdown:costume_box",
-        "mega_showdown:costume_box"
+        "mega_showdown:deoxys_effect",
+        "mega_showdown:deoxys_effect",
+        "mega_showdown:deoxys_effect",
+        "mega_showdown:deoxys_effect"
     ],
     "consume": 0
 }
 ```
 ## Fields 
 - `pokemons`: All the Pokémon's on which this item can be used.
+- `form_apply_order`: This should contain the linear order in which the forms should toggle.
+- `form_aspect_apply_order`: This should contain the linear order in which the aspects should change, should follow `form_apply_order`.
 - `effect`: Particle effects to be played during form change, refer [Custom Particle Effects](https://github.com/yajatkaul/CobblemonMegaShowdown/wiki/Miscellaneous#particle-effects).
-- `aspect_conditions`: This is a universal thing applied to almost all the form changes and some gimmicks, refer [Aspect Conditions](https://github.com/yajatkaul/CobblemonMegaShowdown/wiki/Miscellaneous#aspect-conditions). 
+- `aspect_conditions`: This is a universal thing applied to almost all the form changes and some gimmicks, refer [Aspect Conditions](https://github.com/yajatkaul/CobblemonMegaShowdown/wiki/Miscellaneous#aspect-conditions), Do note that this is a list case not a single case so its multiple Aspect Conditions in there, these conditions also follow the order you define in `form_apply_order`. 
+- `consume`: Tells if the item should be consumed on use and if consumed how many.
 
 # Battle Form Change
 `data/namespace/mega_showdown/battle_form/arceus_bug.json`
