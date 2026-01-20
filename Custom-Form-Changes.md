@@ -43,32 +43,27 @@ These are items which can be used to right click on the mons to toggle their for
     ],
     "aspect_conditions": [ 
         {
-            "required_aspects_apply": [],
-            "apply_aspects": ["incineroar_costume=summer"]
+            "apply": {
+              "aspects": ["meteorite_forme=summer"]
+            }
         },
         {
-            "required_aspects_apply": [["summer-costume"]],
-            "apply_aspects": ["incineroar_costume=champion"]
+            "apply": {
+              "required_aspects": [["normal-forme"]],
+              "aspects": ["meteorite_forme=attack"]
+            }
         },
         {
-            "required_aspects_apply": [["champion-costume"]],
-            "apply_aspects": ["incineroar_costume=royal_mask"]
+            "apply": {
+              "required_forms": ["Attack"],
+              "aspects": ["meteorite_forme=defense"]
+            }
         },
         {
-            "required_aspects_apply": [["royal_mask-costume"]],
-            "apply_aspects": ["incineroar_costume=dancer"]
-        },
-        {
-            "required_aspects_apply": [["dancer-costume"]],
-            "apply_aspects": ["incineroar_costume=1pride"]
-        },
-        {
-            "required_aspects_apply": [["1pride-costume"]],
-            "apply_aspects": ["incineroar_costume=trans_pride"]
-        },
-        {
-            "required_aspects_apply": [["team_skull-costume"]],
-            "apply_aspects": ["incineroar_costume=no"]
+            "apply": {
+              "required_forms": ["Defense"],
+              "aspects": ["meteorite_forme=speed"]
+            }
         }
     ],
     "form_aspect_apply_order": [
