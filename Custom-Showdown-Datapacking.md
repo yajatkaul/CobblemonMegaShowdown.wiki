@@ -1,5 +1,5 @@
 ## Important
-- Make sure to not add comments into your files, it doesn't compile well, you could try using comments like `/* */` but in anycase if u face any issues it could be due to comments.
+- Make sure to not add comments into your files, it doesn't evaluate well, you could try using comments like `/* */` but in anycase if u face any issues it could be due to comments.
 
 ## Abilities
 `data/namespace/mega_showdown/showdown/abilities/ability_name.js`
