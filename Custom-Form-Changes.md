@@ -6,7 +6,7 @@ These are items which can be used to right click on the mons to change their for
   "aspect_conditions": {
     "apply": {
       "aspect": {
-        "blacklist_aspects_apply": [[], []]
+        "blacklist_aspects_apply": [["shadows"], ["armored"]]
       },
       "aspects": ["armored=true"],
     },
