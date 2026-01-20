@@ -107,8 +107,8 @@ These are items which can be used to right click on the mons to toggle their for
 }
 ```
 ## Fields
-- `pokemons`: 
-- `showdown_form_change_id`:
+- `pokemons`: Pokemon's on which this form change should be applicable for.
+- `showdown_form_change_id`: ID of the form change in showdown side.
 - `effect`: Particle effects to be played during form change, refer [Custom Particle Effects](https://github.com/yajatkaul/CobblemonMegaShowdown/wiki/Miscellaneous#particle-effects).
 - `aspect_conditions`: This is a universal thing applied to almost all the form changes and some gimmicks, refer [Aspect Conditions](https://github.com/yajatkaul/CobblemonMegaShowdown/wiki/Miscellaneous#aspect-conditions). 
 
