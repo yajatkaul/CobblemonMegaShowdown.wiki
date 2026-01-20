@@ -35,45 +35,51 @@ These are items which can be used to right click on the mons to toggle their for
 `data/namespace/mega_showdown/form_change_toggle_interact/deoxys_meteoroid.json`
 ```json
 {
-    "form_apply_order": [
-      "normal-forme",
-      "attack-forme",
-      "defense-forme",
-      "speed-forme"
-    ],
-    "aspect_conditions": [ 
-        {
-            "apply": {
-              "aspects": ["meteorite_forme=summer"]
-            }
+  "form_apply_order": [
+    "normal-forme",
+    "attack-forme",
+    "defense-forme",
+    "speed-forme"
+  ],
+  "aspect_conditions": [
+    {
+      "apply": {
+        "aspects": ["meteorite_forme=normal"]
+      }
+    },
+    {
+      "apply": {
+        "aspect": {
+          "required_aspects": [["normal-forme"]]
         },
-        {
-            "apply": {
-              "required_aspects": [["normal-forme"]],
-              "aspects": ["meteorite_forme=attack"]
-            }
+        "aspects": ["meteorite_forme=attack"]
+      }
+    },
+    {
+      "apply": {
+        "form": {
+          "required_forms": ["Attack"]
         },
-        {
-            "apply": {
-              "required_forms": ["Attack"],
-              "aspects": ["meteorite_forme=defense"]
-            }
+        "aspects": ["meteorite_forme=defense"]
+      }
+    },
+    {
+      "apply": {
+        "form": {
+          "required_forms": ["Defense"]
         },
-        {
-            "apply": {
-              "required_forms": ["Defense"],
-              "aspects": ["meteorite_forme=speed"]
-            }
-        }
-    ],
-    "pokemons": ["Deoxys"], 
-    "effects": [
-        "mega_showdown:deoxys_effect",
-        "mega_showdown:deoxys_effect",
-        "mega_showdown:deoxys_effect",
-        "mega_showdown:deoxys_effect"
-    ],
-    "consume": 0
+        "aspects": ["meteorite_forme=speed"]
+      }
+    }
+  ],
+  "pokemons": ["Deoxys"],
+  "effects": [
+    "mega_showdown:deoxys_effect",
+    "mega_showdown:deoxys_effect",
+    "mega_showdown:deoxys_effect",
+    "mega_showdown:deoxys_effect"
+  ],
+  "consume": 0
 }
 ```
 ## Fields 
