@@ -144,35 +144,24 @@ This is file which contains all the data for the particles/animations that have 
 # Size Configuration
 You can change the size and position of your Pokémon's attachments like `Tera Hats`, `Tera Crystal`, `Dynamax Clouds`
 
-`assets/mega_showdown/msd_sizer/charizard.json`
+`assets/namespace/msd_sizer/anyname.json`
 ```json
 {
+  "pokemon": "pikachu",
   "size_config": {
-    "msd:dmax": {
-      "scale": [1.0, 1.0, 1.0],
-      "translate": [0.0, 0.0, 0.0]
-    },
-    "msd:tera_stellar": {
-      "scale": [1.2, 1.2, 1.2],
-      "translate": [0.0, 0.5, 0.0]
-    },
-    "msd:tera_crystal": {
-      "scale": [1.2, 1.2, 1.2]
-    }
-  },
-  "forms": {
-    "Mega-X": {
-      "msd:tera_stellar": {
-        "scale": [1.4, 1.4, 1.4],
-        "translate": [0.0, 0.8, 0.0]
+    "Normal": {
+      "msd:tera_electric": {
+        "scale": [10.0, 10.0, 10.0],
+        "translate": [0.0, 0.0, 0.0]
       }
     },
-    "Galar": {
-      "msd:dmax": {
-        "scale": [1.4, 1.4, 1.4],
-        "translate": [1.0, 1.8, 1.0]
+    "Gmax": {
+      "msd:tera_electric": {
+        "scale": [10.0, 10.0, 10.0],
+        "translate": [0.0, 0.0, 0.0]
       }
     }
   }
 }
 ```
+<img width="1920" height="1080" alt="2026-01-21_02 04 06" src="https://github.com/user-attachments/assets/95a6825f-5ed5-417f-a5c5-6dab985b9df0" />
