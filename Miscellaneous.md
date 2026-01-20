@@ -46,3 +46,60 @@ This is something applied universally to a lot of things, this dictates how and 
    }
 }
 ```
+
+# Particle Effects
+`data/namespace/mega_showdown/effect/effect_name.json`
+```json
+{
+  "minecraft": {
+    "particle_apply": "minecraft:end_rod",
+    "particle_revert": "minecraft:end_rod",
+    "sound_apply": {
+      "sound_id": "minecraft:block.amethyst_block.chime",
+      "pitch": 1.2,
+      "vol": 1
+    },
+    "sound_revert": {
+      "sound_id": "minecraft:block.amethyst_block.chime",
+      "pitch": 1.2,
+      "vol": 1
+    },
+    "animations": {
+      "animations_apply": ["cry"],
+      "expressions_apply": [],
+      "animations_revert": ["cry"],
+      "expressions_revert": [],
+      "apply_delay": 1.2,
+      "revert_delay": 1.2
+    }
+  },
+  "snowstorm": {
+    "source_apply": ["target"],
+    "source_revert": ["target"],
+    "particle_apply": "cobblemon:arceus_dragon",
+    "particle_revert": "cobblemon:arceus_dragon",
+    "apply_after": 3,
+    "revert_after": 3,
+    "sound_apply": {
+      "sound_id": "mega_showdown:arceus_multitype",
+      "pitch": 1.2,
+      "vol": 1
+    },
+    "sound_revert": {
+      "sound_id": "minecraft:block.amethyst_block.chime",
+      "pitch": 1.2,
+      "vol": 1
+    },
+    "animations": {
+      "animations_apply": ["cry"],
+      "expressions_apply": [],
+      "animations_revert": ["cry"],
+      "expressions_revert": [],
+      "apply_delay": 1.2,
+      "revert_delay": 1.2
+    }
+  },
+  "battle_pause_apply": 3.5,
+  "battle_pause_revert": 3.5
+}
+```
