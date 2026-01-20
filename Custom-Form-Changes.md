@@ -66,13 +66,7 @@ These are items which can be used to right click on the mons to toggle their for
             }
         }
     ],
-    "form_aspect_apply_order": [
-        ["incineroar_costume=summer"],
-        ["incineroar_costume=champion"],
-        ["incineroar_costume=royal_mask"],
-        ["incineroar_costume=dancer"]
-    ],
-    "pokemons": ["Incineroar"], 
+    "pokemons": ["Deoxys"], 
     "effects": [
         "mega_showdown:deoxys_effect",
         "mega_showdown:deoxys_effect",
