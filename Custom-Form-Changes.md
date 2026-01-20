@@ -116,15 +116,21 @@ These are items which can be used to right click on the mons to toggle their for
 `data/namespace/mega_showdown/held_form_change/timegear.json`
 ```json
 {
-  "aspect_conditions": {
-    "required_aspects_apply": [],
-    "blacklist_aspects_apply": [["primal"],["origin"]],
-    "required_aspects_revert": [["primal"]],
-    "blacklist_aspects_revert": [],
-    "apply_aspects": ["reversion_state=primal"],
-    "revert_aspects": ["reversion_state=standard"]
+   "pokemons": ["Dialga"],
+   "aspect_conditions": {
+    "apply": {
+      "aspect": {
+        "blacklist_aspects": [["primal"], ["origin"]]
+      },
+      "aspects": ["reversion_state=primal"]
+    },
+    "revert": {
+      "aspect": {
+        "required_aspects": [["primal"]]
+      },
+      "aspects": ["reversion_state=standard"]
+    }
   },
-  "pokemons": ["Dialga"],
   "effect": "mega_showdown:terapagos_effect",
   "tradable": false
 }
