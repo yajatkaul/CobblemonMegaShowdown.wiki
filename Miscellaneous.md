@@ -8,20 +8,20 @@ This is something applied universally to a lot of things, this dictates how and 
   "aspect_conditions": {
      "apply": {
         "aspect": {
-          "required_aspects": [],
-          "blacklist_aspects": []
+          "required_aspects": [["galar", "shiny"], ["mega"]],
+          "blacklist_aspects": [["mega_x]]
         },
         "form": {
-          "required_forms": [],
-          "blacklist_forms": []          
+          "required_forms": ["Galar"],
+          "blacklist_forms": ["Mega"]          
         },
         "ability": {
-          "required_abilities": [],
-          "blacklist_abilities": []
+          "required_abilities": ["blaze"],
+          "blacklist_abilities": ["solarpower"]
         },
         "move": {
-          "required_moves": [],
-          "blacklist_moves": []
+          "required_moves": [["razorleaf", "ember"], ["water_gun"]],
+          "blacklist_moves": [["raindance"]]
         },
         "aspects": []
      },
@@ -62,6 +62,7 @@ This is something applied universally to a lot of things, this dictates how and 
 - `form`: Form Conditions
   - `required_forms`: These are the must of forms that are required on the Pokémon inorder to apply/revert.
   - `blacklist_forms`: These are the blacklisted forms that if found on the Pokémon wont allow him to apply/revert.
+- `aspects`: These are the aspects that are being applied/reverted
 
 # Particle Effects
 This is file which contains all the data for the particles/animations that have to be applied when aspects are applied/reverted during certain events. The particles can be of two different types [Minecraft](https://www.digminecraft.com/lists/particle_list_pe.php) which is used to play vanilla particle effects in a boom effect and you can normally apply sounds and Pokémon animations on apply/revert and Snowstorm which is used to play [Snowstorm Particles](https://snowstorm.net/).
