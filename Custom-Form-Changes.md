@@ -23,10 +23,10 @@ These are items which can be used to right click on the mons to change their for
 }
 ```
 ## Fields 
-- `pokemons` - All the Pokémon's on which this item can be used.
-- `effect` - Particle effects to be played during form change, refer [Custom Particle Effects](https://github.com/yajatkaul/CobblemonMegaShowdown/wiki/Miscellaneous#particle-effects).
-- `aspect_conditions`- This is a universal thing applied to almost all the form changes and some gimmicks, refer [Aspect Conditions](https://github.com/yajatkaul/CobblemonMegaShowdown/wiki/Miscellaneous#aspect-conditions). 
-- `consume` - Tells if the item should be consumed on use and if consumed how many.
+- `pokemons`: All the Pokémon's on which this item can be used.
+- `effect`: Particle effects to be played during form change, refer [Custom Particle Effects](https://github.com/yajatkaul/CobblemonMegaShowdown/wiki/Miscellaneous#particle-effects).
+- `aspect_conditions`: This is a universal thing applied to almost all the form changes and some gimmicks, refer [Aspect Conditions](https://github.com/yajatkaul/CobblemonMegaShowdown/wiki/Miscellaneous#aspect-conditions). 
+- `consume`: Tells if the item should be consumed on use and if consumed how many.
 
 # Form Change Toggle Interact
 
@@ -163,8 +163,8 @@ These are items which can be used to right click on the mons to change their for
 ## Fields
 - `pokemons`: 
 - `showdown_form_change_id`:
-- `effect` - Particle effects to be played during form change, refer [Custom Particle Effects](https://github.com/yajatkaul/CobblemonMegaShowdown/wiki/Miscellaneous#particle-effects).
-- `aspect_conditions`- This is a universal thing applied to almost all the form changes and some gimmicks, refer [Aspect Conditions](https://github.com/yajatkaul/CobblemonMegaShowdown/wiki/Miscellaneous#aspect-conditions). 
+- `effect`: Particle effects to be played during form change, refer [Custom Particle Effects](https://github.com/yajatkaul/CobblemonMegaShowdown/wiki/Miscellaneous#particle-effects).
+- `aspect_conditions`: This is a universal thing applied to almost all the form changes and some gimmicks, refer [Aspect Conditions](https://github.com/yajatkaul/CobblemonMegaShowdown/wiki/Miscellaneous#aspect-conditions). 
 
 # Held Item Form Change
 `data/namespace/mega_showdown/held_form_change/timegear.json`
@@ -190,22 +190,32 @@ This is similar to N-Lunarizer where one item corresponds to one form only, so N
 `data/namespace/mega_showdown/solo_fusion/dream_catcher.json`
 ```json
 {
-  "fusions": ["illusion"],
+  "fusions": ["armored"],
   "pokemons": ["Mismagius"],
   "main_pokemons": ["Rayquaza"],
   "effect": "mega_showdown:illusion",
   "aspect_conditions": {
-    "required_aspects_apply": [],
-    "blacklist_aspects_apply": [
-      ["mega"]
-    ],
-    "required_aspects_revert": [],
-    "blacklist_aspects_revert": [],
-    "apply_aspects": ["illusion=true"],
-    "revert_aspects": ["illusion=false"]
+    "apply": {
+      "aspect": {
+        "blacklist_aspects_apply": [["shadows"], ["armored"]]
+      },
+      "aspects": ["armored=true"],
+    },
+    "revert": {
+      "aspect": {
+        "required_aspects_revert": [["armored"]]
+      },
+      "aspects": ["armored=false"]
+    }
   }
 }
 ```
+- `fusions`: This should contain the aspects on a Pokémon when its fused.
+- `pokemons`: This contains the list of Pokémon's which can use used in fusing.
+- `main_pokemons`: This contains the list of Pokémon's which can act as the main Pokémon to which others are fused.
+- `effect`: Particle effects to be played during form change, refer [Custom Particle Effects](https://github.com/yajatkaul/CobblemonMegaShowdown/wiki/Miscellaneous#particle-effects).
+- `aspect_conditions`: This is a universal thing applied to almost all the form changes and some gimmicks, refer [Aspect Conditions](https://github.com/yajatkaul/CobblemonMegaShowdown/wiki/Miscellaneous#aspect-conditions). 
+
 ## Du Fusion
 This is similar to DNA-Splicer where one item corresponds to two different forms, so Kyurem fuses with Reshiram to become White Kyurem and with Zekrom to become Black Kyurem
 `data/namespace/mega_showdown/du_fusion/dream_catcher.json`
