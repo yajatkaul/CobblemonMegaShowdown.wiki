@@ -47,4 +47,5 @@ Rest of it follows simple [Recipe Datapacking](https://minecraft.wiki/w/Recipe),
 
 # MSD Command 
 You can use MSD commands to directly apply the required components on any item which is currently held in your hand while executing the command. Do note you need `OP level 4` to get access to that command.
+`/msd apply registry namespace`
 <img width="536" height="261" alt="image" src="https://github.com/user-attachments/assets/27725f32-257e-4aff-9bf2-40ab4a950a8d" />
