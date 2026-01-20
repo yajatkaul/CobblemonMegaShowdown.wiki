@@ -19,9 +19,9 @@
         "move": {
           "required_moves": [],
           "blacklist_moves": []
-        }
+        },
         "aspects": []
-     }
+     },
      "revert": {
         "aspect": {
           "required_aspects": [],
@@ -38,7 +38,7 @@
         "move": {
           "required_moves": [],
           "blacklist_moves": []
-        }
+        },
         "aspects": []
      }
    }
