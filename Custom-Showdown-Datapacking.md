@@ -1,6 +1,5 @@
 ## Important
 - Make sure to not add comments into your files, it doesn't compile well, you could try using comments like `/* */` but in anycase if u face any issues it could be due to comments.
-- The file names should not have any Caps or Spaces in them
 
 ## Abilities
 `data/namespace/mega_showdown/showdown/abilities/ability_name.js`
