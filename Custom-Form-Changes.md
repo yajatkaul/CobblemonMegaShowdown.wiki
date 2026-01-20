@@ -149,13 +149,18 @@ These are items which can be used to right click on the mons to change their for
 {
   "pokemons": ["Arceus"],
   "showdown_form_change_id": "bug",
-  "aspects": {
-    "apply_aspects": ["multitype=bug"],
-    "revert_aspects": ["multitype=normal"]
+  "aspect_conditions": {
+    "apply": {
+      "aspects": ["multitype=bug"]
+    },
+    "revert": {
+      "aspects": ["multitype=normal"]
+    }
   },
   "effect": "mega_showdown:arceus_bug"
 }
 ```
+
 
 ## Held Item Form Change
 `data/namespace/mega_showdown/held_form_change/timegear.json`
