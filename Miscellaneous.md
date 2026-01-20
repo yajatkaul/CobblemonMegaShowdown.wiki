@@ -50,10 +50,10 @@ This is something applied universally to a lot of things, this dictates how and 
 ##  Fields
 - `apply`: Conditions required during applying.
 - `revert`: Conditions required during revert.
-- `aspect`: Aspect Conditions
+- `aspect`: Aspect Conditions, these are nested lists meaning you can have certain specific combo's only then you would proceed such as shiny and galarin both aspects should be present.
   - `required_aspects`: These are the must of aspects that are required on the Pokémon inorder to apply/revert.
   - `blacklist_aspects`: These are the blacklisted aspects that if found on the Pokémon wont allow him to apply/revert.
-- `move`: Move Conditions
+- `move`: Move Conditions, these are nested lists meaning you can have certain specific combo's only then you would proceed such as ember and water gun both moves should be present.
   - `required_moves`: These are the must of moves that are required on the Pokémon inorder to apply/revert.
   - `blacklist_moves`: These are the blacklisted moves that if found on the Pokémon wont allow him to apply/revert.
 - `ability`: Ability Conditions
