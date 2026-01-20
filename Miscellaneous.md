@@ -105,3 +105,11 @@ This is file which contains all the data for the particles/animations that have 
   "battle_pause_revert": 3.5
 }
 ```
+
+##  Fields
+- `Minecraft`:
+  - 
+- `Snowstorm`: 
+  -
+- `battle_pause_apply`:
+- `battle_pause_revert`:
