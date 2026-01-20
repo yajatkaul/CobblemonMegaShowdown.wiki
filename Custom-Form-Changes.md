@@ -36,10 +36,10 @@ These are items which can be used to right click on the mons to toggle their for
 ```json
 {
     "form_apply_order": [
-      "summer-costume",
-      "champion-costume",
-      "royal_mask-costume",
-      "dancer-costume"
+      "normal-forme",
+      "attack-forme",
+      "defense-forme",
+      "speed-forme"
     ],
     "aspect_conditions": [ 
         {
