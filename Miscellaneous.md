@@ -107,9 +107,10 @@ This is file which contains all the data for the particles/animations that have 
 ```
 
 ##  Fields
-- `Minecraft`:
-  - 
-- `Snowstorm`: 
+- `Minecraft`: Minecraft particle settings
+  - `particle_apply`: Resourcelocation of the vanilla particle you want to be played during apply.
+  - `particle_revert`: Resourcelocation of the vanilla particle you want to be played during revert. 
+- `Snowstorm`: Snowstorm particle settings
   -
-- `battle_pause_apply`:
-- `battle_pause_revert`:
+- `battle_pause_apply`: When an effect is being applied during a battle and you require a pause in the battle for your particles to be played you can add a x second delay to the battle using this.
+- `battle_pause_revert`: When an effect is being reverted during a battle and you require a pause in the battle for your particles to be played you can add a x second delay to the battle using this.
