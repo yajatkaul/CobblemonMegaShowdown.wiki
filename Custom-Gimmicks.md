@@ -26,6 +26,7 @@ To make a mega form you can refer how [Cobblemon](https://gitlab.com/cable-mc/co
 
 ### 2. Feature Assignment
 To assign the mega feature to the Pokémon you have 2 ways
+
 Put `feature_name: "Mega Evolution"` in species_additions/species
 ```json
 {
