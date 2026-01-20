@@ -171,10 +171,70 @@ This is similar to N-Lunarizer where one item corresponds to one form only, so N
 
 ## Du Fusion
 This is similar to DNA-Splicer where one item corresponds to two different forms, so Kyurem fuses with Reshiram to become White Kyurem and with Zekrom to become Black Kyurem
-`data/namespace/mega_showdown/du_fusion/dream_catcher.json`
+`data/namespace/mega_showdown/du_fusion/dna_splicers.json`
 ```json
-
+{
+  "fusions1": ["white"],
+  "fusions2": ["black"],
+  "pokemons1": ["Reshiram"],
+  "pokemon_1_aspect_conditions": {
+    "apply": {
+      "aspect": {
+        "blacklist_aspects": [["white"], ["black"]]
+      },
+      "aspects": ["white=true"]
+    },
+    "revert": {
+      "aspect": {
+        "required_aspects": [["white"]]
+      },
+      "aspects": ["white=false"]
+    }
+  },
+  "pokemons2": ["Zekrom"],
+  "pokemon_2_aspect_conditions": {
+    "apply": {
+      "aspect": {
+        "blacklist_aspects": [["white"], ["black"]]
+      },
+      "aspects": ["black=true"]
+    },
+    "revert": {
+      "aspect": {
+        "required_aspects": [["black"]]
+      },
+      "aspects": ["black=false"]
+    }
+  },
+  "main_pokemons": ["Kyurem"],
+  "pokemon_main_aspect_conditions": {
+    "apply": {
+      "aspect": {
+        "blacklist_aspects": [["white"], ["black"]]
+      },
+      "aspects": []
+    },
+    "revert": {
+      "aspect": {
+        "required_aspects": [["white"], ["black"]]
+      },
+      "aspects": []
+    }
+  },
+  "effect_for_fusion1": "mega_showdown:white_fusion",
+  "effect_for_fusion2": "mega_showdown:black_fusion"
+}
 ```
 ### Fields
-- `effect`: Particle effects to be played during form change, refer [Custom Particle Effects](https://github.com/yajatkaul/CobblemonMegaShowdown/wiki/Miscellaneous#particle-effects).
+- `fusions1`: Aspects that will be present on the main Pokémon when fused with the first fusion partner (e.g., "white" for White Kyurem).
+- `fusions2`: Aspects that will be present on the main Pokémon when fused with the second fusion partner (e.g., "black" for Black Kyurem).
+- `pokemons1`: List of Pokémon that can act as the first fusion partner (e.g., Reshiram).
+- `pokemons2`: List of Pokémon that can act as the second fusion partner (e.g., Zekrom).
+- `main_pokemons`: List of Pokémon that act as the main/base Pokémon in the fusion (e.g., Kyurem).
+- `effects`: Particle effects to be played during form change, refer [Custom Particle Effects](https://github.com/yajatkaul/CobblemonMegaShowdown/wiki/Miscellaneous#particle-effects).
+  - `effect_for_fusion1`: When fusion one takes place which particles should be used.
+  - `effect_for_fusion2`: When fusion two takes place which particles should be used.
 - `aspect_conditions`: This is a universal thing applied to almost all the form changes and some gimmicks, refer [Aspect Conditions](https://github.com/yajatkaul/CobblemonMegaShowdown/wiki/Miscellaneous#aspect-conditions). 
+  - `pokemon_main_aspect_conditions`: Aspect conditions for the main Pokémon, controlling when it can undergo fusion and what aspects are applied/reverted.
+  - `pokemon_1_aspect_conditions`: Aspect conditions for the first fusion partner, controlling when it can fuse and what aspects are applied/reverted.
+  - `pokemon_2_aspect_conditions`: Aspect conditions for the second fusion partner, controlling when it can fuse and what aspects are applied/reverted.
