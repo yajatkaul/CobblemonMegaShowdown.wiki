@@ -27,8 +27,10 @@ To add your custom type icon you would need 2 png's
 one should be 18x18 and the other should be 32x32
 now put them in
 
-`assets/mega_showdown/textures/gui/types/toxic.png` -> 32x32
+`assets/mega_showdown/textures/gui/types/toxic.png` -> 32x32 Example
 
-`assets/mega_showdown/textures/gui/types/toxic_small.png` -> 18x18
+`assets/mega_showdown/textures/gui/types/toxic_small.png` -> 18x18 Example
+
+`assets/mega_showdown/textures/gui/summary/tera_types/type.png` -> 32x32 [Example](https://github.com/yajatkaul/CobblemonMegaShowdown/blob/main/common/src/main/resources/assets/mega_showdown/textures/gui/summary/tera_types/dark.png) 
 
 <img width="690" height="378" alt="image" src="https://github.com/user-attachments/assets/c94969dd-773f-49bb-9cb3-b4e0b03606d6" />
