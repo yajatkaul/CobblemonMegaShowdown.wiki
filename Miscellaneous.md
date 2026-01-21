@@ -166,8 +166,8 @@ You can change the size and position of your Pokémon's attachments like `Tera H
         "translate": [0.0, 0.0, 0.0]
       }
     },
-    "Gmax": {
-      "msd:tera_electric": {
+    "Gmax": { // Form name
+      "msd:tera_electric": {  //Type you want to edit the size of
         "scale": [10.0, 10.0, 10.0],
         "translate": [0.0, 0.0, 0.0]
       }
@@ -175,4 +175,8 @@ You can change the size and position of your Pokémon's attachments like `Tera H
   }
 }
 ```
+So for Tera Hats you would use `msd:tera_typename` to tweak this.
+For Dmax Clouds you would use `msd:dmax`.
+For Tera Crystal you would use `msd:tera_crystal`.
+
 <img width="1920" height="1080" alt="2026-01-21_02 04 06" src="https://github.com/user-attachments/assets/95a6825f-5ed5-417f-a5c5-6dab985b9df0" />
