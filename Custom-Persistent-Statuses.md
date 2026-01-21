@@ -62,6 +62,7 @@ damageStatusData
 # Assets
 To how the texture visual indication of your texture you would add your png
 
-`assets/cobblemon/textures/gui/party/status_statusname.png`
+`assets/cobblemon/textures/gui/party/status_statusname.png` - [Example](https://gitlab.com/cable-mc/cobblemon/-/blob/main/common/src/main/resources/assets/cobblemon/textures/gui/party/status_brn.png?ref_type=heads)
+`assets/cobblemon/textures/gui/battle/battle_status_statusname.png` - [Example](https://gitlab.com/cable-mc/cobblemon/-/blob/main/common/src/main/resources/assets/cobblemon/textures/gui/battle/battle_status_brn.png?ref_type=heads)
 
 <img width="570" height="150" alt="image" src="https://github.com/user-attachments/assets/1d1c4c8f-199c-4654-a647-02ff49978717" />
