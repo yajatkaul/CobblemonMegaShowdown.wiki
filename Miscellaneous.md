@@ -23,6 +23,10 @@ This is something applied universally to a lot of things, this dictates how and 
           "required_moves": [["razorleaf", "ember"], ["water_gun"]],
           "blacklist_moves": [["raindance"]]
         },
+        "friendship": {
+          "min_friendship": 0,
+          "max_friendship": 100
+        },
         "aspects": ["galar=true"]
      },
      "revert": {
@@ -41,6 +45,10 @@ This is something applied universally to a lot of things, this dictates how and 
         "move": {
           "required_moves": [],
           "blacklist_moves": []
+        },
+        "friendship": {
+          "min_friendship": 0,
+          "max_friendship": 100
         },
         "aspects": ["galar=false"]
      }
@@ -62,6 +70,9 @@ This is something applied universally to a lot of things, this dictates how and 
 - `form`: Form Conditions
   - `required_forms`: These are the must of forms that are required on the Pokémon inorder to apply/revert.
   - `blacklist_forms`: These are the blacklisted forms that if found on the Pokémon wont allow him to apply/revert.
+- `friendship`: Friendship Conditions
+  - `min_friendship`: Min friendship required to use on the Pokémon.
+  - `max_friendship`: Max friendship required to use on the Pokémon.
 - `aspects`: These are the aspects that are being applied/reverted
 
 # Particle Effects
