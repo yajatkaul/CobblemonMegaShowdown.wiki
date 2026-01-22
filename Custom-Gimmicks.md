@@ -96,7 +96,7 @@ You would need 3 thing -
    ]
 }
 ```
-You can apply layers and stuff same as in Pokémon and you must call the animation `idle` (if you want one that is, since its optional) since that's the only state it can have.
+You can apply layers and stuff same as in Pokémon and you must call the animation `idle` (if you want one that is, since its optional) since that's the only state it can have. Incase you want to replace MSD Hats you may look [here](https://github.com/yajatkaul/CobblemonMegaShowdown/tree/main/common/src/main/resources/assets/cobblemon/bedrock/generic).
 
 # Dynamax
 `data/namespace/mega_showdown/gmax/squartle.json`
