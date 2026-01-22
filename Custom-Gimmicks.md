@@ -73,6 +73,30 @@ To add a custom tera you would first require to make a custom type, you can refe
 }
 ```
 Currently the supported colors are red, blue, green, yellow, brown, light_blue, purple, pink, black, gray, light_grey, orange, lime, teal, indigo, magenta, tan, navy, white.
+## Assets Loading
+Similar to how you add Pokémon's, you can add/replace custom Tera Hats as well.
+You would need 3 thing -
+- Animations (Optional)
+`assets/namespace/bedrock/generic/animations/custom_hat.json`
+- Model File
+`assets/namespace/bedrock/generic/models/custom_hat.geo.json`
+- Variations File (basically just a resolver)
+`assets/namespace/bedrock/generic/variations/2_custom_hat.json`
+```json
+{
+  "name": "cobblemon:tera_hat",
+  "order": 2,
+  "variations": [
+    {
+      "aspects": [],
+      "poser": "cobblemon:tera_hat",
+      "model": "namespace:custom_hat.geo",
+      "texture": "namespace:textures/tera_hat/tera_hat.png"
+    }
+   ]
+}
+```
+You can apply layers and stuff same as in Pokémon and you must call the animation `idle` (if you want one that is, since its optional) since that's the only state it can have.
 
 # Dynamax
 `data/namespace/mega_showdown/gmax/squartle.json`
