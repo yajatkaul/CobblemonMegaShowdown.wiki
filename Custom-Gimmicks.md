@@ -77,11 +77,13 @@ Currently the supported colors are red, blue, green, yellow, brown, light_blue, 
 Similar to how you add Pokémon's, you can add/replace custom Tera Hats as well.
 You would need 3 thing -
 - Animations (Optional)
+
 `assets/namespace/bedrock/generic/animations/custom_hat.json`
 - Model File
 
 `assets/namespace/bedrock/generic/models/custom_hat.geo.json`
 - Variations File (basically just a resolver)
+
 `assets/namespace/bedrock/generic/variations/2_custom_hat.json`
 ```json
 {
