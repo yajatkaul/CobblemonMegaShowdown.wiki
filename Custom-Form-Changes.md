@@ -155,7 +155,7 @@ This is similar to N-Lunarizer where one item corresponds to one form only, so N
   "aspect_conditions": {
     "apply": {
       "aspect": {
-        "blacklist_aspects_apply": [["shadows"], ["armored"]]
+        "blacklist_aspects": [["shadows"], ["armored"]]
       },
       "aspects": ["armored=true"],
     },
