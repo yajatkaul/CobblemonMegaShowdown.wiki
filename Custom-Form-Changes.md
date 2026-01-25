@@ -9,13 +9,13 @@ These are items which can be used to right click on the mons to change their for
   "aspect_conditions": {
     "apply": {
       "aspect": {
-        "blacklist_aspects_apply": [["shadows"], ["armored"]]
+        "blacklist_aspects": [["shadows"], ["armored"]]
       },
       "aspects": ["armored=true"],
     },
     "revert": {
       "aspect": {
-        "required_aspects_revert": [["armored"]]
+        "required_aspects": [["armored"]]
       },
       "aspects": ["armored=false"]
     }
@@ -161,7 +161,7 @@ This is similar to N-Lunarizer where one item corresponds to one form only, so N
     },
     "revert": {
       "aspect": {
-        "required_aspects_revert": [["armored"]]
+        "required_aspects": [["armored"]]
       },
       "aspects": ["armored=false"]
     }
