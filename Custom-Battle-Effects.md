@@ -12,8 +12,8 @@ Currently there are only 2 which you can datapack right now
 }
 ```
 ### Fields
-- `type*`: This is the battle type
-- `name*`: This should be the effect id from showdown
+- `type*`: This is the battle type.
+- `name*`: This should be the effect id from showdown.
 - `id*`: This is the particles you make in [Snowstorm Particles](https://snowstorm.net/).
 
 ## Hazard
@@ -27,7 +27,7 @@ Currently there are only 2 which you can datapack right now
 }
 ```
 ### Fields
-- `type*`: This is the battle type
-- `name*`: This should be the effect id from showdown
+- `type*`: This is the battle type.
+- `name*`: This should be the effect id from showdown.
 - `id*`: This is the particles you make in [Snowstorm Particles](https://snowstorm.net/).
 - `tickInterval*`: This is after how many ticks should the particle be respawned.
