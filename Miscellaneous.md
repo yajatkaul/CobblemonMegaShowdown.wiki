@@ -182,3 +182,8 @@ For Dmax Clouds you would use `msd:dmax`.
 For Tera Crystal you would use `msd:tera_crystal`.
 
 <img width="700" height="500" alt="2026-01-21_02 04 06" src="https://github.com/user-attachments/assets/95a6825f-5ed5-417f-a5c5-6dab985b9df0" />
+
+# Snowstorm particles
+When you make [Snowstorm Particles](https://snowstorm.net/) they are supposed to go in
+`assets/namespace/bedrock/particles`
+You can find plenty of examples [here](https://github.com/yajatkaul/CobblemonMegaShowdown/tree/main/common/src/main/resources/assets/cobblemon/bedrock/particles). 
