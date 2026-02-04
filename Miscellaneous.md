@@ -137,7 +137,7 @@ This is file which contains all the data for the particles/animations that have 
 ##  Fields
 - `minecraft`: Minecraft particle settings
   - `particle_apply/revert`: Resourcelocation of the vanilla particle you want to be played during apply/revert.
-- `snowstorm`: Snowstorm particle settings
+- `snowstorm`: Snowstorm particle settings, Click here for [implementation](https://github.com/yajatkaul/CobblemonMegaShowdown/tree/main/common/src/main/resources/assets/cobblemon/bedrock/particles).
   - `particle_apply/revert`: Resourcelocation of the snowstorm particle you want to be played during apply/revert.
   - `source_apply/revert`: This is the name of the locator on the model you are playing the particles from.
   - `apply/revert_after`: This is a x second delay you can apply to sync with your particles wrt your aspects being applied.
