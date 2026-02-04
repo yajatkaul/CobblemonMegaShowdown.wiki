@@ -1,6 +1,6 @@
 To create a custom type you first start of with declaring it 
 
-`data/namespace/mega_showdown/custom_type/Toxic.json`
+`data/namespace/mega_showdown/custom_type/toxic.json`
 ```json
 {
    "name": "Toxic",
