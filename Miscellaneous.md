@@ -27,7 +27,8 @@ This is something applied universally to a lot of things, this dictates how and 
           "min_friendship": 0,
           "max_friendship": 100
         },
-        "aspects": ["galar=true"]
+        "aspects": ["galar=true"],
+        "pokemon_properties": "friendship=255"
      },
      "revert": {
         "aspect": {
@@ -50,7 +51,8 @@ This is something applied universally to a lot of things, this dictates how and 
           "min_friendship": 0,
           "max_friendship": 100
         },
-        "aspects": ["galar=false"]
+        "aspects": ["galar=false"],
+        "pokemon_properties": "friendship=255"
      }
    }
 }
@@ -74,6 +76,7 @@ This is something applied universally to a lot of things, this dictates how and 
   - `min_friendship`: Min friendship required to use on the Pokémon.
   - `max_friendship`: Max friendship required to use on the Pokémon.
 - `aspects`: These are the aspects that are being applied/reverted
+- `pokemon_properties`: This field can be used to apply any Pokémon properties to the Pokémon like scale, tera type etc.
 
 # Particle Effects
 This is file which contains all the data for the particles/animations that have to be applied when aspects are applied/reverted during certain events. The particles can be of two different types [Minecraft](https://www.digminecraft.com/lists/particle_list_pe.php) which is used to play vanilla particle effects in a boom effect and you can normally apply sounds and Pokémon animations on apply/revert and Snowstorm which is used to play [Snowstorm Particles](https://snowstorm.net/).
