@@ -52,7 +52,7 @@ This is something applied universally to a lot of things, this dictates how and 
           "max_friendship": 100
         },
         "aspects": ["galar=false"],
-        "pokemon_properties": "friendship=255"
+        "pokemon_properties": "friendship=255 tera_type=fire"
      }
    }
 }
