@@ -172,7 +172,8 @@ You can change the size and position of your Pokémon's attachments like `Tera H
     "Gmax": { // Form name
       "msd:tera_electric": {  //Type you want to edit the size of
         "scale": [10.0, 10.0, 10.0],
-        "translate": [0.0, 0.0, 0.0]
+        "translate": [0.0, 0.0, 0.0],
+        "rotation": [0.0, 180.0, 0.0]
       }
     }
   }
