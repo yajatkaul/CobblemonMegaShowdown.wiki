@@ -113,6 +113,8 @@ You can apply layers and stuff same as in Pokémon and you must call the animati
 - `pokemon_showdown_id*`: Showdown Pokémon Id of the Pokémon you want the ability to Gmax
 - `gmax_move*`: Showdown move id you want to use as the gmax move you can refer [Custom Showdown Moves](https://github.com/yajatkaul/CobblemonMegaShowdown/wiki/Custom-Showdown-Datapacking#moves) to checkout how to make custom moves, and refer this [Showdown Example](https://gitlab.com/cable-mc/cobblemon-showdown/-/blob/master/data/moves.ts?ref_type=heads#L6940) on how to make a gmax move.
 
+Additionally you would need to add a form called GMAX in the species file as well like [here](https://gitlab.com/cable-mc/cobblemon/-/blob/main/common/src/main/resources/data/cobblemon/species/generation1/butterfree.json#L223).
+
 ## Z Crystal
 `data/namespace/mega_showdown/z_crystal_item/waterium_z.json`
 ```json
