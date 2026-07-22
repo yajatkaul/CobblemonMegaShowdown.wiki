@@ -16,7 +16,22 @@ To make your custom mega Pokémon you start of with registering your custom mega
 }
 ```
 ## Fields
-- `showdown_id*`: This is supposed to be the exact same as the showdown item name you can refer to [Custom Held Item](https://github.com/yajatkaul/CobblemonMegaShowdown/wiki/Custom-Showdown-Datapacking#held-items) to check how to make custom showdown held items, as for how to make a mega stone in general you can refer [Showdown Mega Stone](https://gitlab.com/cable-mc/cobblemon-showdown/-/blob/master/data/items.ts?ref_type=heads#L766) 
+- `showdown_id*`: This is supposed to be the exact same as the showdown item name you can refer to [Custom Held Item](https://github.com/yajatkaul/CobblemonMegaShowdown/wiki/Custom-Showdown-Datapacking#held-items) to check how to make custom showdown held items, as for how to make a mega stone in general you can refer 
+`namespace/mega_showdown/held_items/slowbronite.js`
+```js
+({
+    name: "Slowbronite",
+    spritenum: 620,
+    megaStone: { "Slowbro": "Slowbro-Mega" },
+    itemUser: ["Slowbro"],
+    onTakeItem(item, source) {
+        return !item.megaStone?.[source.baseSpecies.baseSpecies];
+    },
+    num: 760,
+    gen: 6,
+    isNonstandard: "Past",
+}) 
+```
 - `pokemons*`: This will have the species name of all the Pokémons which can be evolved using this stone.
 - `aspect_conditions*`: This is a universal(mostly) field which tells what aspects to apply and under only which conditions they can be applied you can refer [Aspect Conditions](https://github.com/yajatkaul/CobblemonMegaShowdown/wiki/Miscellaneous#aspect-conditions).
 ## Assets
